@@ -28,6 +28,9 @@ jobs:
         # 0.9.998 is the first release with builder support for the
         # "instances" config section.
         run: pip install -r requirements.txt
+      
+      - name: Remove previous fonts
+        run: rm -rf fonts/
 
       - name: Build fonts
         run: gftools builder sources/config.yaml
