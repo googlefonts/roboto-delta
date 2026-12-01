@@ -7,7 +7,7 @@ familyName: "Roboto Delta"
 splitItalic: false
 extraFontmakeArgs: "--production-names"
 stat:
-  ? RobotoDelta[BARS,BDSZ,GRAD,STLI,STLO,STUI,STUO,VANG,VROT,WDSP,XOFI,XOLC,XOPQ,XOUC,XTFI,XTLC,XTRA,XTSP,XTTW,XTUC,XTUD,XTUR,YOFI,YOLB,YOLC,YOPE,YOPQ,YOUC,YTAS,YTDE,YTFI,YTLC,YTOS,YTTL,YTUC,opsz,wdth,wght].ttf
+  ? RobotoDelta[GRAD,XTSP,opsz,wdth,wght].ttf
   : - name: Weight
       tag: wght
       values:
@@ -311,7 +311,7 @@ stat:
         value: 0
         flags: 2
         linkedValue: 1
-  ? RobotoDelta-Italic[BARS,BDSZ,GRAD,STLI,STLO,STUI,STUO,VANG,VROT,WDSP,XOFI,XOLC,XOPQ,XOUC,XTFI,XTLC,XTRA,XTSP,XTTW,XTUC,XTUD,XTUR,YOFI,YOLB,YOLC,YOPE,YOPQ,YOUC,YTAS,YTDE,YTFI,YTLC,YTOS,YTTL,YTUC,opsz,wdth,wght].ttf
+  ? RobotoDelta-Italic[GRAD,XTSP,opsz,wdth,wght].ttf
   : - name: Weight
       tag: wght
       values:
@@ -617,32 +617,32 @@ stat:
 recipe:
   # Add the meta table (dlng/slng script tags); appended to the
   # auto-generated VF steps because these are all postprocesses
-  "../fonts/variable/RobotoDelta[BARS,BDSZ,GRAD,STLI,STLO,STUI,STUO,VANG,VROT,WDSP,XOFI,XOLC,XOPQ,XOUC,XTFI,XTLC,XTRA,XTSP,XTTW,XTUC,XTUD,XTUR,YOFI,YOLB,YOLC,YOPE,YOPQ,YOUC,YTAS,YTDE,YTFI,YTLC,YTOS,YTTL,YTUC,opsz,wdth,wght].ttf":
+  "../fonts/variable/RobotoDelta[GRAD,XTSP,opsz,wdth,wght].ttf":
     - postprocess: exec
       exe: python3
       args: ../tools/add_meta.py $in
-  "../fonts/variable/RobotoDelta-Italic[BARS,BDSZ,GRAD,STLI,STLO,STUI,STUO,VANG,VROT,WDSP,XOFI,XOLC,XOPQ,XOUC,XTFI,XTLC,XTRA,XTSP,XTTW,XTUC,XTUD,XTUR,YOFI,YOLB,YOLC,YOPE,YOPQ,YOUC,YTAS,YTDE,YTFI,YTLC,YTOS,YTTL,YTUC,opsz,wdth,wght].ttf":
+  "../fonts/variable/RobotoDelta-Italic[GRAD,XTSP,opsz,wdth,wght].ttf":
     - postprocess: exec
       exe: python3
       args: ../tools/add_meta.py $in
   "../fonts/variable/avar1/RobotoDelta[BARS,BDSZ,GRAD,STLI,STLO,STUI,STUO,VANG,VROT,WDSP,XOFI,XOLC,XOPQ,XOUC,XTFI,XTLC,XTRA,XTSP,XTTW,XTUC,XTUD,XTUR,YOFI,YOLB,YOLC,YOPE,YOPQ,YOUC,YTAS,YTDE,YTFI,YTLC,YTOS,YTTL,YTUC,opsz,wdth,wght].ttf":
-    - source: "../fonts/variable/RobotoDelta[BARS,BDSZ,GRAD,STLI,STLO,STUI,STUO,VANG,VROT,WDSP,XOFI,XOLC,XOPQ,XOUC,XTFI,XTLC,XTRA,XTSP,XTTW,XTUC,XTUD,XTUR,YOFI,YOLB,YOLC,YOPE,YOPQ,YOUC,YTAS,YTDE,YTFI,YTLC,YTOS,YTTL,YTUC,opsz,wdth,wght].ttf"
+    - source: "../fonts/variable/RobotoDelta[GRAD,XTSP,opsz,wdth,wght].ttf"
     - operation: avar2ToAvar1
       args: --no-verify --grid opsz,wdth,wght --grid-cuts 1 --max-masters 600
   "../fonts/variable/avar1/RobotoDelta-Italic[BARS,BDSZ,GRAD,STLI,STLO,STUI,STUO,VANG,VROT,WDSP,XOFI,XOLC,XOPQ,XOUC,XTFI,XTLC,XTRA,XTSP,XTTW,XTUC,XTUD,XTUR,YOFI,YOLB,YOLC,YOPE,YOPQ,YOUC,YTAS,YTDE,YTFI,YTLC,YTOS,YTTL,YTUC,opsz,wdth,wght].ttf":
-    - source: "../fonts/variable/RobotoDelta-Italic[BARS,BDSZ,GRAD,STLI,STLO,STUI,STUO,VANG,VROT,WDSP,XOFI,XOLC,XOPQ,XOUC,XTFI,XTLC,XTRA,XTSP,XTTW,XTUC,XTUD,XTUR,YOFI,YOLB,YOLC,YOPE,YOPQ,YOUC,YTAS,YTDE,YTFI,YTLC,YTOS,YTTL,YTUC,opsz,wdth,wght].ttf"
+    - source: "../fonts/variable/RobotoDelta-Italic[GRAD,XTSP,opsz,wdth,wght].ttf"
     - operation: avar2ToAvar1
       args: --no-verify --grid opsz,wdth,wght --grid-cuts 1 --max-masters 600
 
     # The five-axis flatten
   "../fonts/variable/avar1/RobotoDelta[GRAD,XTSP,opsz,wdth,wght].ttf":
-    - source: "../fonts/variable/RobotoDelta[BARS,BDSZ,GRAD,STLI,STLO,STUI,STUO,VANG,VROT,WDSP,XOFI,XOLC,XOPQ,XOUC,XTFI,XTLC,XTRA,XTSP,XTTW,XTUC,XTUD,XTUR,YOFI,YOLB,YOLC,YOPE,YOPQ,YOUC,YTAS,YTDE,YTFI,YTLC,YTOS,YTTL,YTUC,opsz,wdth,wght].ttf"
+    - source: "../fonts/variable/RobotoDelta[GRAD,XTSP,opsz,wdth,wght].ttf"
     - operation: avar2ToAvar1
       args: --no-verify --axes opsz,wdth,wght,GRAD,XTSP --grid opsz,wdth,wght
     - operation: rename
       name: Roboto Delta
   "../fonts/variable/avar1/RobotoDelta-Italic[GRAD,XTSP,opsz,wdth,wght].ttf":
-    - source: "../fonts/variable/RobotoDelta-Italic[BARS,BDSZ,GRAD,STLI,STLO,STUI,STUO,VANG,VROT,WDSP,XOFI,XOLC,XOPQ,XOUC,XTFI,XTLC,XTRA,XTSP,XTTW,XTUC,XTUD,XTUR,YOFI,YOLB,YOLC,YOPE,YOPQ,YOUC,YTAS,YTDE,YTFI,YTLC,YTOS,YTTL,YTUC,opsz,wdth,wght].ttf"
+    - source: "../fonts/variable/RobotoDelta-Italic[GRAD,XTSP,opsz,wdth,wght].ttf"
     - operation: avar2ToAvar1
       args: --no-verify --axes opsz,wdth,wght,GRAD,XTSP --grid opsz,wdth,wght
     - operation: rename
