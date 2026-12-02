@@ -58,48 +58,19 @@ Fonts Folder
 The Fonts folder currently contains two subfolders which correspond to different development stages of the project.
 
 ```
-Fonts
-├── AsciiAlpha/
-├── LGCAlpha/
-├── TechAlpha/
+fonts/
+├── variable
+│   ├── avar1
+└── webfonts
+
+    └── RobotoDelta[GRAD,XTSP,opsz,wdth,wght].woff2
 ```
+
 <dl>
-  <dt>AsciiAlpha</dt>
-  <dd>Our second (successful) attempt at building an avar2 font, ascii only.</dd>
-  <dt>LGCAlpha</dt>
-  <dd>THIS contains the latest WIP fonts.</em></dd>
-  <dt>TechAlpha</dt>
-  <dd>Our first (failed) attempt at building an avar2 font. ⚠️ <em>These files are no longer useful and can probably be archived in a branch.</em></dd>
-</dl>
-
-### ASCII Alpha 
-
-```
-AsciiAlpha
-├── RobotoA2-avar1-VF.ttf
-├── RobotoA2-avar2-VF.ttf
-└── RobotoA2-avar2-fences-VF.ttf
-```
-<dl>
-  <dt>RobotoA2-Roman_avar1.ttf</dt>
-  <dd>Variable font in avar1 format. Blended axes are created by instantiating their extrema from parametric axes, and inserting them into the designspace as sources.</dd>
-  <dt>RobotoA2-Roman_avar2.ttf</dt>
-  <dd>Variable font in avar2 format. Blended axes are created by defining mappings from parametric axes to extrema input values.</dd>
-  <dt>RobotoA2-Roman_avar2_fences.ttf</dt>
-  <dd>Attempt to build an avar2 font with “fences” to restrict the limits of parametric values at blended extrema locations. ⚠️ <em>The added fences work at the default location, but not at the blended extrema.</em>*</dd>
-</dl>
-
-\* see [Implementing fences](https://github.com/googlefonts/amstelvar-avar2/issues/4)
-
-### LGC Alpha 
-
-```
-LGCAlpha
-└── Roboto-Delta-blended-parametric-VF.ttf
-```
-<dl>
-  <dt>Roboto-Delta-blended-parametric-VF.ttf</dt>
-  <dd>Variable font in avar2 format. Blended axes are created by defining mappings from parametric axes to extrema input values</dd>
+  <dt>Fonts/variable</dt>
+  <dd>This folder contains the avar2 variable fonts</dd>
+  <dt>Fonts/variable/avar1</dt>
+  <dd>This folder contains avar1 versions of the variable fonts. They are needed for application such as Indesign that do not support avar2 yet</dt>
 </dl>
 
 
@@ -110,53 +81,16 @@ Just like the Fonts folder, the Sources folder contains subfolders which corresp
 
 ```
 Source
-├── TechAlpha/
-└── Parametric-avar2/
+├── Italic/
+├── Roman/
+└── TechAlpha/
 ```
 
 <dl>
   <dt>TechAlpha</dt>
   <dd>Sources in the TechAlpha folder were derived from the original RobotoFlexavar1 parametric sources. A measurements file in JSON format is included, as well as the original extrema sources in a subfolder. <em>With the exception of the `extrema` sources and the measurements file (which are used in the initial blends calculation, see below), all other files are no longer useful and can probably be archived in a branch.</em></dd>
-  <dt>Parametric-avar2</dt>
-  <dd>Sources in the Parametric-avar2 folder were recreated from a revised default. These are the current WIP files.</dd>
-  <dt>tools</dt>
-  <dd>This folder collects various small scripts which were used during development of TechAlpha and/or Parametric-avar2 sources. Most of them are no longer needed. The most relevant ones are listed below.</dd>
 </dl>
 
-
-### Parametric-avar2
-
-Folder containing source files, designspace, and features.
-
-```
-Roman
-├── *.ufo
-├── measurements.json
-├── blends.json
-├── fences.json
-├── features
-│   └── *.fea
-└── Roboto-Delta-blended-parametric.designspace
-```
-
-<dl>
-	<dt>*.ufo</dt>
-	<dd>Font sources in UFO format, with files named according to their variation parameters.</dd>
-	<dt>measurements.json</dt>
-	<dd>Standalone JSON file containing definitions for various font- and glyph-level measurements. Created using the <a href='#'>Measurements tool</a> from the <a href='#'>VariableValues</a> extension. See <a href='http://gferreira.github.io/fb-variable-values/reference/measurements-format/'>Measurements format</a> for documentation of the data format.</dd>
-	<dt>blends.json</dt>
-	<dd>Standalone JSON file containing definitions of blended axes and blended sources from parametric axes. This data is used to build the avar2 designspace.</dd>
-	<dt>fences.json</dt>
-	<dd>Standalone JSON file containing definitions of min/max fence values for parametric values at blended sources. This data is used to add mappings for fences to the avar2 designspace (experimental).</dd>
-	<dt>features</dt>
-	<dd>Subfolder with files containing OpenType code which can be linked to the source fonts. <em>Currently not used when building the variable fonts.</em></dd>
-	<dt>instances</dt>
-	<dd>Subfolder containing instances generated from the parametric sources, which are used to add blended axes to the avar1 designspace. Also useful for comparison with the original RobotoFlex var1 sources for blended extrema.</dd>
-	<dt>Roboto-Delta-blended-parametric.designspace</dt>
-	<dd>Designspace for building avar2 variable font. Includes avar2 mappings which define blended sources from parametric values.</dd>
-</dl>
-
-\* All variable fonts are built into the `Fonts/LGCAlpha` folder.
 
 ## Tools folder
 
@@ -197,8 +131,8 @@ pip install -r requirements.txt
 deactivate
 ```
 
-Finally build Variable Fonts.
+Finally build.
 
 ```
-sh source/Parametric-avar2/build-Roboto-delta.sh
+gftools builder sources/config.yaml
 ```
