@@ -48,19 +48,15 @@
 		</contour>
 		<contour>
 			<point x="417" y="-170" type="line"/>
-			<point x="417" y="110" type="line"/>
-			<point x="601" y="110" type="line"/>
-			<point x="601" y="80" type="line"/>
-			<point x="615" y="70" type="line"/>
+			<point x="417" y="93" type="line"/>
+			<point x="615" y="93" type="line"/>
 			<point x="615" y="-170" type="line"/>
 		</contour>
 		<contour>
-			<point x="431" y="1356" type="line"/>
-			<point x="431" y="1386" type="line"/>
-			<point x="417" y="1396" type="line"/>
+			<point x="417" y="1376" type="line"/>
 			<point x="417" y="1586" type="line"/>
 			<point x="615" y="1586" type="line"/>
-			<point x="615" y="1356" type="line"/>
+			<point x="615" y="1376" type="line"/>
 		</contour>
 	</outline>
 </glyph>
