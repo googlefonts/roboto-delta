@@ -4,6 +4,6 @@
 	<advance width="648"/>
 	<outline>
 		<component base="O"/>
-		<component base="diagonalbarO" xOffset="81" yOffset="-6.5"/>
+		<component base="diagonalbarO" xOffset="79" yOffset="-6"/>
 	</outline>
 </glyph>

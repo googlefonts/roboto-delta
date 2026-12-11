@@ -32,5 +32,9 @@
 		<string>uni20B_5.glif</string>
 		<key>won</key>
 		<string>won.glif</string>
+		<key>Oslash.rvrn</key>
+		<string>O_slash.rvrn.glif</string>
+		<key>oslash.rvrn</key>
+		<string>oslash.rvrn.glif</string>
 	</dict>
 </plist>

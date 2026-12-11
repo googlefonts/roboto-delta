@@ -364,3 +364,8 @@ ellipsis=period&period&period | 0x2026
 periodcentered.loclCAT=periodcentered
 periodcentered.loclCAT.case=periodcentered
 increment=Delta | 0x2206
+
+Oslash.rvrn=O+diagonalbarO.rvrn@center
+oslash.rvrn=o+diagonalbaro.rvrn@center
+Oslashacute.rvrn=O+diagonalbarO.rvrn@center+acutecomb.case@O:top
+oslashacute.rvrn=o+diagonalbaro.rvrn@center+acutecomb@o:top
