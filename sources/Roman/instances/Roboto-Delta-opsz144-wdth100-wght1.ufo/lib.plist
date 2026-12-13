@@ -881,6 +881,8 @@
 		<array>
 			<string>A</string>
 			<string>V</string>
+			<string>diagonalbarO.rvrn</string>
+			<string>diagonalbaro.rvrn</string>
 		</array>
 		<key>public.truetype.instructions</key>
 		<dict>
