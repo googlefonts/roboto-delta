@@ -32,10 +32,4 @@
 	<anchor name="_top" x="68.8683259811" y="1052"/>
 	<anchor name="top" x="197.4650457915" y="1657"/>
 	<anchor name="_topright" x="68.8683259811" y="1052"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

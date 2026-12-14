@@ -29,11 +29,4 @@
 		</contour>
 	</outline>
 	<anchor name="cy_descender" x="845" y="0"/>
-	<guideline x="1123" y="741" angle="90" identifier="nfCxFSb4p1"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

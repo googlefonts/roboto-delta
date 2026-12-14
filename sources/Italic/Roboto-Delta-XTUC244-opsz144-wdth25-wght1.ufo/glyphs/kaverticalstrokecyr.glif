@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="kaverticalstrokecyr" format="2">
+	<unicode hex="049D"/>
+	<advance width="1210"/>
+	<outline>
+		<contour>
+			<point x="655.3570136471" y="852" type="line"/>
+			<point x="516.7701354382" y="200" type="line"/>
+			<point x="351.7701354382" y="200" type="line"/>
+			<point x="490.3570136471" y="852" type="line"/>
+		</contour>
+		<contour>
+			<point x="402.8683259811" y="1052" type="line"/>
+			<point x="179.2588231042" y="0" type="line"/>
+			<point x="-6.7411768958" y="0" type="line"/>
+			<point x="216.8683259811" y="1052" type="line"/>
+		</contour>
+		<contour>
+			<point x="854.2588231042" y="0" type="line"/>
+			<point x="562.4985292675" y="481" type="line"/>
+			<point x="704.2806560379" y="607" type="line"/>
+			<point x="1080.2588231042" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="521.9183257229" y="610" type="line"/>
+			<point x="603.9183257229" y="610" type="line"/>
+			<point x="1052.8683259811" y="1052" type="line"/>
+			<point x="1266.8683259811" y="1052" type="line"/>
+			<point x="660.0976242808" y="465" type="line"/>
+			<point x="491.0976242808" y="465" type="line"/>
+		</contour>
+	</outline>
+</glyph>

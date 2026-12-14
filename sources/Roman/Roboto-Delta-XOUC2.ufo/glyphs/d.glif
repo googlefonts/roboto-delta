@@ -48,10 +48,4 @@
 	<anchor name="center" x="849" y="1223"/>
 	<anchor name="top" x="585" y="1456"/>
 	<anchor name="topright" x="1122" y="1052"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

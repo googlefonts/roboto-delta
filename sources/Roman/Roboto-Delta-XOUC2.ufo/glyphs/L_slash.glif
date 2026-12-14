@@ -6,10 +6,4 @@
 		<component base="L"/>
 		<component base="diagonalbarl" xOffset="-141"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

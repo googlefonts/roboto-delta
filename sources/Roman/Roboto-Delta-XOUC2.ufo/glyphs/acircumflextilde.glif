@@ -7,10 +7,4 @@
 		<component base="circumflexcomb-stack" xOffset="553" yOffset="-1"/>
 		<component base="tildecomb-stack" xOffset="553" yOffset="408"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

@@ -4,13 +4,6 @@
 	<dict>
 		<key>com.typemytype.robofont.segmentType</key>
 		<string>qcurve</string>
-		<key>org.unifiedfontobject.normalizer.modTimes</key>
-		<string>version: 0.6.3
-1762738702.4 fontinfo.plist
-1762738702.4 groups.plist
-1760718425.5 kerning.plist
-1762739858.5 layercontents.plist
-1762738702.4 metainfo.plist</string>
 		<key>public.glyphOrder</key>
 		<array>
 			<string>.null</string>
@@ -1062,6 +1055,10 @@
 			<string>Yu-dash.case</string>
 			<string>yu-dash</string>
 			<string>idot</string>
+			<string>Oslash.rvrn</string>
+			<string>oslash.rvrn</string>
+			<string>Oslashacute.rvrn</string>
+			<string>oslashacute.rvrn</string>
 		</array>
 	</dict>
 </plist>

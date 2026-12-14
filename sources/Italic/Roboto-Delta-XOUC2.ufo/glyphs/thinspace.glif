@@ -2,10 +2,4 @@
 <glyph name="thinspace" format="2">
 	<unicode hex="2009"/>
 	<advance width="100"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

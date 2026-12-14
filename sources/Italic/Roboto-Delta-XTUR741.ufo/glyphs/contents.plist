@@ -102,8 +102,12 @@
 		<string>O_ogonek.glif</string>
 		<key>Oslash</key>
 		<string>O_slash.glif</string>
+		<key>Oslash.rvrn</key>
+		<string>O_slash.rvrn.glif</string>
 		<key>Oslashacute</key>
 		<string>O_slashacute.glif</string>
+		<key>Oslashacute.rvrn</key>
+		<string>O_slashacute.rvrn.glif</string>
 		<key>Otilde</key>
 		<string>O_tilde.glif</string>
 		<key>Otildemacron</key>
@@ -196,6 +200,8 @@
 		<string>dblgravecomb.case.glif</string>
 		<key>diagonalbarO</key>
 		<string>diagonalbarO_.glif</string>
+		<key>diagonalbarO.rvrn</key>
+		<string>diagonalbarO_.rvrn.glif</string>
 		<key>dieresis-stack.case</key>
 		<string>dieresis-stack.case.glif</string>
 		<key>dieresis.case</key>

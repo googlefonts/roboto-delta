@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Oslash.rvrn" format="2">
+	<advance width="648"/>
+	<outline>
+		<component base="O"/>
+		<component base="diagonalbarO.rvrn" xOffset="82.5" yOffset="-6.5"/>
+	</outline>
+</glyph>

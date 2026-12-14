@@ -4,13 +4,6 @@
 	<dict>
 		<key>com.typemytype.robofont.segmentType</key>
 		<string>qcurve</string>
-		<key>org.unifiedfontobject.normalizer.modTimes</key>
-		<string>version: 0.6.3
-1761350135.7 fontinfo.plist
-1761350135.7 groups.plist
-1760718422.1 kerning.plist
-1762739857.9 layercontents.plist
-1761350135.7 metainfo.plist</string>
 		<key>public.glyphOrder</key>
 		<array>
 			<string>dollar</string>
@@ -28,6 +21,10 @@
 			<string>uni20B2</string>
 			<string>uni20B5</string>
 			<string>coloncurrency.rvrn</string>
+			<string>Oslash.rvrn</string>
+			<string>oslash.rvrn</string>
+			<string>diagonalbarO.rvrn</string>
+			<string>diagonalbaro.rvrn</string>
 		</array>
 	</dict>
 </plist>

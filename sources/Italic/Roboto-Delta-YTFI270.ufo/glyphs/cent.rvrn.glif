@@ -35,22 +35,14 @@
 		<contour>
 			<point x="290.8776013205" y="-110" type="line"/>
 			<point x="322.761085571" y="40" type="line"/>
-			<point x="330.7368774344" y="54" type="line"/>
-			<point x="333.0749996128" y="65" type="line"/>
-			<point x="473.0749996128" y="65" type="line"/>
-			<point x="469.8866511877" y="50" type="line"/>
 			<point x="472.761085571" y="40" type="line"/>
 			<point x="440.8776013205" y="-110" type="line"/>
 		</contour>
 		<contour>
-			<point x="413.8464930474" y="445" type="line"/>
-			<point x="415.5469455407" y="453" type="line"/>
 			<point x="412.6725111574" y="463" type="line"/>
 			<point x="447.9569003947" y="629" type="line"/>
 			<point x="597.9569003947" y="629" type="line"/>
 			<point x="562.6725111574" y="463" type="line"/>
-			<point x="554.9092758557" y="450" type="line"/>
-			<point x="553.8464930474" y="445" type="line"/>
 		</contour>
 	</outline>
 </glyph>

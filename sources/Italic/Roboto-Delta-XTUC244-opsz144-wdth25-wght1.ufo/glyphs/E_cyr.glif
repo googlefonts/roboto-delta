@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Ecyr" format="2">
+	<unicode hex="042D"/>
+	<advance width="626"/>
+	<outline>
+		<contour>
+			<point x="435.6807692903" y="830" type="line"/>
+			<point x="402.0968325465" y="672" type="line"/>
+			<point x="233.0968325465" y="672" type="line"/>
+			<point x="266.6807692903" y="830" type="line"/>
+		</contour>
+		<contour>
+			<point x="305.5219456698" y="674" type="qcurve" smooth="yes"/>
+			<point x="331.6664027552" y="797" type="line" smooth="yes"/>
+			<point x="387.9938915978" y="1062"/>
+			<point x="438.258597632" y="1322"/>
+			<point x="427.258597632" y="1322" type="qcurve" smooth="yes"/>
+			<point x="417.258597632" y="1322"/>
+			<point x="373.9984165314" y="1142"/>
+			<point x="344.4530544593" y="1003" type="qcurve" smooth="yes"/>
+			<point x="341.6898191575" y="990" type="line"/>
+			<point x="149.6898191575" y="990" type="line"/>
+			<point x="152.4530544593" y="1003" type="line" smooth="yes"/>
+			<point x="197.5150455333" y="1215"/>
+			<point x="357.1178737459" y="1486"/>
+			<point x="463.1178737459" y="1486" type="qcurve" smooth="yes"/>
+			<point x="564.1178737459" y="1486"/>
+			<point x="593.6845024896" y="1117"/>
+			<point x="525.2412896319" y="795" type="qcurve" smooth="yes"/>
+			<point x="506.5363122049" y="707" type="line" smooth="yes"/>
+			<point x="426.615045017" y="331"/>
+			<point x="213.8821262541" y="-30"/>
+			<point x="139.8821262541" y="-30" type="qcurve" smooth="yes"/>
+			<point x="45.8821262541" y="-30"/>
+			<point x="-5.7766527813" y="258.587755102"/>
+			<point x="37.2473980341" y="461" type="qcurve" smooth="yes"/>
+			<point x="38.3101808425" y="466" type="line"/>
+			<point x="230.3101808425" y="466" type="line"/>
+			<point x="229.2473980341" y="461" type="line" smooth="yes"/>
+			<point x="200.7648187703" y="327"/>
+			<point x="164.741402368" y="134"/>
+			<point x="174.741402368" y="134" type="qcurve" smooth="yes"/>
+			<point x="186.741402368" y="134"/>
+			<point x="253.870701184" y="431"/>
+		</contour>
+	</outline>
+	<anchor name="top" x="455.7411768958" y="1456"/>
+</glyph>

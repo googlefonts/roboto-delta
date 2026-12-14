@@ -10,9 +10,6 @@
 		<integer>-500</integer>
 		<key>familyName</key>
 		<string>Roboto Delta</string>
-		<key>guidelines</key>
-		<array>
-		</array>
 		<key>italicAngle</key>
 		<integer>0</integer>
 		<key>openTypeHeadLowestRecPPEM</key>

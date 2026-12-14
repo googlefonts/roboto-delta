@@ -21,43 +21,27 @@
 			<point x="746" y="1456" type="line"/>
 		</contour>
 		<contour>
-			<point x="800" y="985" type="line"/>
-			<point x="846" y="985" type="line"/>
 			<point x="846" y="995" type="line"/>
-			<point x="1067" y="997" type="line"/>
-			<point x="1067" y="835" type="line"/>
+			<point x="1067" y="995" type="line"/>
+			<point x="1067" y="833" type="line"/>
 			<point x="846" y="833" type="line"/>
-			<point x="846" y="838" type="line"/>
-			<point x="800" y="838" type="line"/>
 		</contour>
 		<contour>
 			<point x="-43" y="833" type="line"/>
 			<point x="-43" y="995" type="line"/>
 			<point x="168" y="995" type="line"/>
-			<point x="168" y="985" type="line"/>
-			<point x="211" y="985" type="line"/>
-			<point x="211" y="838" type="line"/>
-			<point x="168" y="838" type="line"/>
 			<point x="168" y="833" type="line"/>
 		</contour>
 		<contour>
-			<point x="800" y="679" type="line"/>
-			<point x="846" y="679" type="line"/>
 			<point x="846" y="684" type="line"/>
-			<point x="1067" y="686" type="line"/>
-			<point x="1067" y="525" type="line"/>
+			<point x="1067" y="684" type="line"/>
+			<point x="1067" y="523" type="line"/>
 			<point x="846" y="523" type="line"/>
-			<point x="846" y="533" type="line"/>
-			<point x="800" y="533" type="line"/>
 		</contour>
 		<contour>
 			<point x="-43" y="523" type="line"/>
 			<point x="-43" y="684" type="line"/>
 			<point x="168" y="684" type="line"/>
-			<point x="168" y="679" type="line"/>
-			<point x="211" y="679" type="line"/>
-			<point x="211" y="533" type="line"/>
-			<point x="168" y="533" type="line"/>
 			<point x="168" y="523" type="line"/>
 		</contour>
 	</outline>

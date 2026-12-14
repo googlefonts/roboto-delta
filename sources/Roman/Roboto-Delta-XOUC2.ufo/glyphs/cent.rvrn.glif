@@ -35,28 +35,14 @@
 		<contour>
 			<point x="469" y="0" type="line"/>
 			<point x="469" y="197" type="line"/>
-			<point x="474" y="211" type="line"/>
-			<point x="474" y="224" type="line"/>
-			<point x="614" y="224" type="line"/>
-			<point x="614" y="210" type="line"/>
-			<point x="619" y="200" type="line"/>
+			<point x="619" y="197" type="line"/>
 			<point x="619" y="0" type="line"/>
 		</contour>
 		<contour>
-			<point x="474" y="1167" type="line"/>
-			<point x="474" y="1182" type="line"/>
 			<point x="469" y="1192" type="line"/>
 			<point x="469" y="1402" type="line"/>
 			<point x="619" y="1402" type="line"/>
 			<point x="619" y="1192" type="line"/>
-			<point x="614" y="1179" type="line"/>
-			<point x="614" y="1167" type="line"/>
 		</contour>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

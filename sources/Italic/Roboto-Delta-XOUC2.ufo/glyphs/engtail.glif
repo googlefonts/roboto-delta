@@ -25,10 +25,4 @@
 		</contour>
 	</outline>
 	<anchor name="_engtail" x="275.2588231042" y="0"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

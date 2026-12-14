@@ -3,24 +3,16 @@
 	<advance width="1274"/>
 	<outline>
 		<contour>
-			<point x="604" y="-190" type="line"/>
-			<point x="604" y="57" type="line"/>
-			<point x="622" y="71" type="line"/>
-			<point x="622" y="71" type="line"/>
-			<point x="752" y="71" type="line"/>
-			<point x="752" y="70" type="line"/>
-			<point x="774" y="60" type="line"/>
-			<point x="774" y="-190" type="line"/>
+			<point x="608" y="-190" type="line"/>
+			<point x="608" y="58" type="line"/>
+			<point x="778" y="58" type="line"/>
+			<point x="778" y="-190" type="line"/>
 		</contour>
 		<contour>
-			<point x="622" y="1389" type="line"/>
-			<point x="622" y="1392" type="line"/>
-			<point x="607" y="1402" type="line"/>
-			<point x="607" y="1632" type="line"/>
-			<point x="767" y="1632" type="line"/>
-			<point x="767" y="1402" type="line"/>
-			<point x="752" y="1389" type="line"/>
-			<point x="752" y="1389" type="line"/>
+			<point x="611" y="1379" type="line"/>
+			<point x="611" y="1632" type="line"/>
+			<point x="771" y="1632" type="line"/>
+			<point x="771" y="1379" type="line"/>
 		</contour>
 		<contour>
 			<point x="1120" y="745" type="line"/>

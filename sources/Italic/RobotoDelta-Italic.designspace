@@ -255,7 +255,7 @@
             <dimension name="XTUR" xvalue="463"/>
             <dimension name="WDSP" xvalue="235"/>
             <!-- BARS EXCEPTION TO OPEN BARS FOR $¢Øø -->
-            <dimension name="BARS" xvalue="0"/>
+            <dimension name="BARS" xvalue="1000"/>
             <dimension name="XTUD" xvalue="463"/>
             <dimension name="STUI" xvalue="92"/>
             <dimension name="STUO" xvalue="92"/>
@@ -388,7 +388,7 @@
             <dimension name="XTUR" xvalue="463"/>
             <dimension name="WDSP" xvalue="250"/>
             <!-- BARS EXCEPTION TO OPEN BARS FOR $¢Øø -->
-            <dimension name="BARS" xvalue="0"/>
+            <dimension name="BARS" xvalue="1000"/>
             <dimension name="XTUD" xvalue="463"/>
             <dimension name="STUI" xvalue="92"/>
             <dimension name="STUO" xvalue="92"/>
@@ -521,7 +521,7 @@
             <dimension name="XTUR" xvalue="463"/>
             <dimension name="WDSP" xvalue="265"/>
             <!-- BARS EXCEPTION TO OPEN BARS FOR $¢Øø -->
-            <dimension name="BARS" xvalue="0"/>
+            <dimension name="BARS" xvalue="1000"/>
             <dimension name="XTUD" xvalue="463"/>
             <dimension name="STUI" xvalue="92"/>
             <dimension name="STUO" xvalue="92"/>
@@ -655,7 +655,7 @@
             <dimension name="XTUR" xvalue="463"/>
             <dimension name="WDSP" xvalue="220"/>
             <!-- BARS EXCEPTION TO OPEN BARS FOR $¢Øø -->
-            <dimension name="BARS" xvalue="0"/>
+            <dimension name="BARS" xvalue="1000"/>
             <dimension name="XTUD" xvalue="463"/>
             <dimension name="STUI" xvalue="92"/>
             <dimension name="STUO" xvalue="92"/>
@@ -788,7 +788,7 @@
             <dimension name="XTUR" xvalue="463"/>
             <dimension name="WDSP" xvalue="246"/>
             <!-- BARS EXCEPTION TO OPEN BARS FOR $¢Øø -->
-            <dimension name="BARS" xvalue="0"/>
+            <dimension name="BARS" xvalue="1000"/>
             <dimension name="XTUD" xvalue="463"/>
             <dimension name="STUI" xvalue="92"/>
             <dimension name="STUO" xvalue="92"/>
@@ -922,7 +922,7 @@
             <dimension name="XTUR" xvalue="463"/>
             <dimension name="WDSP" xvalue="250"/>
             <!-- BARS EXCEPTION TO OPEN BARS FOR $¢Øø -->
-            <dimension name="BARS" xvalue="0"/>
+            <dimension name="BARS" xvalue="1000"/>
             <dimension name="XTUD" xvalue="463"/>
             <dimension name="STUI" xvalue="92"/>
             <dimension name="STUO" xvalue="92"/>
@@ -1013,7 +1013,7 @@
             <dimension name="XTUR" xvalue="463"/>
             <dimension name="WDSP" xvalue="70"/>
             <!-- BARS EXCEPTION TO OPEN BARS FOR $¢Øø -->
-            <dimension name="BARS" xvalue="0"/>
+            <dimension name="BARS" xvalue="1000"/>
             <dimension name="XTUD" xvalue="463"/>
             <dimension name="STUI" xvalue="566"/>
             <dimension name="STUO" xvalue="722"/>
@@ -1057,7 +1057,7 @@
             <dimension name="XTUR" xvalue="463"/>
             <dimension name="WDSP" xvalue="250"/>
             <!-- BARS EXCEPTION TO OPEN BARS FOR $¢Øø -->
-            <dimension name="BARS" xvalue="0"/>
+            <dimension name="BARS" xvalue="1000"/>
             <!-- XTUD EXCEPTION TO OPEN TRANSPARENCY FOR UPPERCASE DIAGONALS -->
             <dimension name="XTUD" xvalue="515"/>
             <dimension name="STUI" xvalue="180"/>
@@ -1235,7 +1235,7 @@
             <dimension name="XTUR" xvalue="463"/>
             <dimension name="WDSP" xvalue="250"/>
             <!-- BARS EXCEPTION TO OPEN BARS FOR $¢Øø -->
-            <dimension name="BARS" xvalue="0"/>
+            <dimension name="BARS" xvalue="1000"/>
             <!-- XTUD EXCEPTION TO OPEN TRANSPARENCY FOR UPPERCASE DIAGONALS -->
             <dimension name="XTUD" xvalue="550"/>
             <dimension name="STUI" xvalue="444"/>
@@ -1373,7 +1373,7 @@
             <dimension name="XTUR" xvalue="480"/>
             <dimension name="WDSP" xvalue="390"/>
             <!-- BARS EXCEPTION TO OPEN BARS FOR $¢Øø -->
-            <dimension name="BARS" xvalue="0"/>
+            <dimension name="BARS" xvalue="1000"/>
             <dimension name="XTUD" xvalue="463"/>
             <dimension name="STUI" xvalue="92"/>
             <dimension name="STUO" xvalue="92"/>
@@ -1719,6 +1719,81 @@
       
     </mappings>
   </axes>
+  
+  <rules processing="first">
+    <rule name="bars-alternates">
+      <!-- Region 1 A + Region 2 A | user opsz 8 to 18 -->
+      <conditionset>
+        <condition name="opsz" minimum="-1" maximum="0.08941650390625"/>
+        <condition name="wght" minimum="600" maximum="1000"/>
+        <condition name="wdth" minimum="25" maximum="100"/>
+      </conditionset>
+      <!-- Region 1 B | user opsz 18 to 36 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.08941650390625" maximum="0.491943359375"/>
+        <condition name="wght" minimum="400" maximum="1000"/>
+        <condition name="wdth" minimum="25" maximum="50"/>
+      </conditionset>
+      <!-- Region 1 C + Region 2 C | user opsz 36 to 72 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.491943359375" maximum="0.83245849609375"/>
+        <condition name="wght" minimum="300" maximum="1000"/>
+        <condition name="wdth" minimum="25" maximum="99.9954223632812"/>
+      </conditionset>
+      <!-- Region 1 D | user opsz 72 to 144 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.8325" maximum="1"/>
+        <condition name="wght" minimum="1" maximum="1000"/>
+        <condition name="wdth" minimum="25" maximum="49.993896484375"/>
+      </conditionset>
+      <!-- Region 2 B | user opsz 18 to 36 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.08941650390625" maximum="0.491943359375"/>
+        <condition name="wght" minimum="300" maximum="1000"/>
+        <condition name="wdth" minimum="50" maximum="99.9954223632812"/>
+      </conditionset>
+      <!-- Region 2 D | user opsz 72 to 144 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.8325" maximum="1"/>
+        <condition name="wght" minimum="500" maximum="1000"/>
+        <condition name="wdth" minimum="50" maximum="119.99658203125"/>
+      </conditionset>
+      <!-- Region 3 A | user opsz 8 to 18 -->
+      <conditionset>
+        <condition name="opsz" minimum="-1" maximum="0.08935546875"/>
+        <condition name="wght" minimum="401" maximum="1000"/>
+        <condition name="wdth" minimum="100" maximum="151"/>
+      </conditionset>
+      <!-- Region 3B + Region 3 C | user opsz 18 to 72 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.08941650390625" maximum="0.83245849609375"/>
+        <condition name="wght" minimum="600" maximum="1000"/>
+        <condition name="wdth" minimum="100" maximum="151"/>
+      </conditionset>
+      <!-- Region 3 D | user opsz 72 to 144 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.8325" maximum="1"/>
+        <condition name="wght" minimum="700" maximum="1000"/>
+        <condition name="wdth" minimum="120" maximum="151"/>
+      </conditionset>
+
+      <sub name="dollar" with="dollar.rvrn"/>
+      <sub name="cent" with="cent.rvrn"/>
+      <sub name="coloncurrency" with="coloncurrency.rvrn"/>
+      <sub name="naira" with="naira.rvrn"/>
+      <sub name="won" with="won.rvrn"/>
+      <sub name="uni20B1" with="uni20B1.rvrn"/>
+      <sub name="uni20B2" with="uni20B2.rvrn"/>
+      <sub name="uni20B5" with="uni20B5.rvrn"/>
+      <sub name="hryvnia" with="hryvnia.rvrn"/>
+      <sub name="Oslash" with="Oslash.rvrn"/>
+      <sub name="oslash" with="oslash.rvrn"/>
+      <sub name="Oslashacute" with="Oslashacute.rvrn"/>
+      <sub name="oslashacute" with="oslashacute.rvrn"/>
+      <sub name="diagonalbarO" with="diagonalbarO.rvrn"/>
+      <sub name="diagonalbaro" with="diagonalbaro.rvrn"/>
+    </rule>
+  </rules>
   
   <sources>
     <source filename="Roboto-Delta-wght400.ufo" familyname="Roboto Delta" stylename="Regular">
@@ -2278,7 +2353,7 @@
         <dimension name="STLO" xvalue="32"/>
       </location>
     </source>
-    <source filename="Roboto-Delta-XTUC244-opsz144-wdth25-wght100.ufo" familyname="Roboto Delta" stylename="XTUC244-opsz144-wdth25-wght100" layer="foreground">
+    <source filename="Roboto-Delta-XTUC244-opsz144-wdth25-wght1.ufo" familyname="Roboto Delta" stylename="XTUC244-opsz144-wdth25-wght1" layer="foreground">
       <location>
         <dimension name="opsz" xvalue="1"/>
         <dimension name="wght" xvalue="1"/>
@@ -2407,7 +2482,7 @@
         <dimension name="STLO" xvalue="32"/>
       </location>
     </source>
-    <source filename="Roboto-Delta-XTUC741-opsz144-wdth100-wght100.ufo" familyname="Roboto Delta" stylename="XTUC741-opsz144-wdth100-wght100" layer="foreground">
+    <source filename="Roboto-Delta-XTUC741-opsz144-wdth100-wght1.ufo" familyname="Roboto Delta" stylename="XTUC741-opsz144-wdth100-wght1" layer="foreground">
       <location>
         <dimension name="opsz" xvalue="1"/>
         <dimension name="wght" xvalue="1"/>
@@ -2450,7 +2525,7 @@
         <dimension name="STLO" xvalue="32"/>
       </location>
     </source>
-    <source filename="Roboto-Delta-XTUC741-opsz144-wdth151-wght100.ufo" familyname="Roboto Delta" stylename="XTUC741-opsz144-wdth151-wght100" layer="foreground">
+    <source filename="Roboto-Delta-XTUC741-opsz144-wdth151-wght1.ufo" familyname="Roboto Delta" stylename="XTUC741-opsz144-wdth151-wght1" layer="foreground">
       <location>
         <dimension name="opsz" xvalue="1"/>
         <dimension name="wght" xvalue="1"/>
@@ -2536,7 +2611,7 @@
         <dimension name="STLO" xvalue="32"/>
       </location>
     </source>
-    <source filename="Roboto-Delta-XTLC244-opsz144-wdth25-wght100.ufo" familyname="Roboto Delta" stylename="XTLC244-opsz144-wdth25-wght100" layer="public.default">
+    <source filename="Roboto-Delta-XTLC244-opsz144-wdth25-wght1.ufo" familyname="Roboto Delta" stylename="XTLC244-opsz144-wdth25-wght1" layer="public.default">
       <location>
         <dimension name="opsz" xvalue="1"/>
         <dimension name="wght" xvalue="1"/>
@@ -2665,7 +2740,7 @@
         <dimension name="STLO" xvalue="32"/>
       </location>
     </source>
-    <source filename="Roboto-Delta-XTLC741-opsz144-wdth151-wght100.ufo" familyname="Roboto Delta" stylename="XTLC741-opsz144-wdth151-wght100" layer="foreground">
+    <source filename="Roboto-Delta-XTLC741-opsz144-wdth151-wght1.ufo" familyname="Roboto Delta" stylename="XTLC741-opsz144-wdth151-wght1" layer="foreground">
       <location>
         <dimension name="opsz" xvalue="1"/>
         <dimension name="wght" xvalue="1"/>
@@ -2751,7 +2826,7 @@
         <dimension name="STLO" xvalue="32"/>
       </location>
     </source>
-    <source filename="Roboto-Delta-XTFI244-opsz144-wdth25-wght100.ufo" familyname="Roboto Delta" stylename="XTFI244-opsz144-wdth25-wght100" layer="foreground">
+    <source filename="Roboto-Delta-XTFI244-opsz144-wdth25-wght1.ufo" familyname="Roboto Delta" stylename="XTFI244-opsz144-wdth25-wght1" layer="foreground">
       <location>
         <dimension name="opsz" xvalue="1"/>
         <dimension name="wght" xvalue="1"/>
@@ -2837,7 +2912,7 @@
         <dimension name="STLO" xvalue="32"/>
       </location>
     </source>
-    <source filename="Roboto-Delta-XTFI741-opsz144-wdth100-wght100.ufo" familyname="Roboto Delta" stylename="XTFI741-opsz144-wdth100-wght100" layer="foreground">
+    <source filename="Roboto-Delta-XTFI741-opsz144-wdth100-wght1.ufo" familyname="Roboto Delta" stylename="XTFI741-opsz144-wdth100-wght1" layer="foreground">
       <location>
         <dimension name="opsz" xvalue="1"/>
         <dimension name="wght" xvalue="1"/>
@@ -2923,7 +2998,7 @@
         <dimension name="STLO" xvalue="32"/>
       </location>
     </source>
-    <source filename="Roboto-Delta-XTFI741-opsz144-wdth151-wght100.ufo" familyname="Roboto Delta" stylename="XTFI741-opsz144-wdth151-wght100" layer="foreground">
+    <source filename="Roboto-Delta-XTFI741-opsz144-wdth151-wght1.ufo" familyname="Roboto Delta" stylename="XTFI741-opsz144-wdth151-wght1" layer="foreground">
       <location>
         <dimension name="opsz" xvalue="1"/>
         <dimension name="wght" xvalue="1"/>
@@ -4684,7 +4759,7 @@
         <dimension name="BDSZ" xvalue="0"/>
       </location>
     </source>
-    <source filename="instances/Roboto-Delta-opsz144-wdth25-wght100.ufo" familyname="Roboto Delta" stylename="opsz144-wdth25-wght100">
+    <source filename="instances/Roboto-Delta-opsz144-wdth25-wght1.ufo" familyname="Roboto Delta" stylename="opsz144-wdth25-wght1">
       <kerning copy="1"/>
       <location>
         <dimension name="opsz" xvalue="1"/>
@@ -4813,7 +4888,7 @@
         <dimension name="BDSZ" xvalue="0"/>
       </location>
     </source>
-    <source filename="instances/Roboto-Delta-opsz144-wdth100-wght100.ufo" familyname="Roboto Delta" stylename="opsz144-wdth100-wght100">
+    <source filename="instances/Roboto-Delta-opsz144-wdth100-wght1.ufo" familyname="Roboto Delta" stylename="opsz144-wdth100-wght1">
       <kerning copy="1"/>
       <location>
         <dimension name="opsz" xvalue="1"/>
@@ -4943,4 +5018,13 @@
       </location>
     </source>
   </sources>
+
+  <lib>
+    <dict>
+      <key>com.github.fonttools.varLib.featureVarsFeatureTag</key>
+      <string>rvrn,rlig</string>
+    </dict>
+  </lib>
+
+
 </designspace>

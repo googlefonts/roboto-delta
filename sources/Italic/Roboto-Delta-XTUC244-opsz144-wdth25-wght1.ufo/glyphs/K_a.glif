@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Ka" format="2">
+	<unicode hex="041A"/>
+	<advance width="686"/>
+	<outline>
+		<contour>
+			<point x="258.2588231042" y="0" type="line"/>
+			<point x="384.2708144364" y="654" type="line"/>
+			<point x="510.1928733587" y="823" type="line"/>
+			<point x="493.2588231042" y="0" type="line"/>
+		</contour>
+		<contour>
+			<point x="287.6807692903" y="830" type="line"/>
+			<point x="406.6807692903" y="830" type="line"/>
+			<point x="545.7411768958" y="1456" type="line"/>
+			<point x="761.7411768958" y="1456" type="line"/>
+			<point x="455.0968325465" y="672" type="line"/>
+			<point x="254.0968325465" y="672" type="line"/>
+		</contour>
+		<contour>
+			<point x="15.2588231042" y="0" type="line"/>
+			<point x="324.7411768958" y="1456" type="line"/>
+			<point x="516.7411768958" y="1456" type="line"/>
+			<point x="207.2588231042" y="0" type="line"/>
+		</contour>
+	</outline>
+	<anchor name="top" x="531.7411768958" y="1456"/>
+	<anchor name="cy_descender" x="258.2588231042" y="0"/>
+</glyph>

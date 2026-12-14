@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="diagonalbaro.rvrn" format="2">
+	<advance width="512"/>
+	<outline>
+		<contour>
+			<point x="128" y="-68" type="line"/>
+			<point x="108" y="-41" type="line"/>
+			<point x="263" y="-79" type="line"/>
+			<point x="292" y="-70" type="line"/>
+		</contour>
+		<contour>
+			<point x="223" y="1064" type="line"/>
+			<point x="395" y="1064" type="line"/>
+			<point x="394" y="1009" type="line"/>
+			<point x="237" y="1048" type="line"/>
+		</contour>
+	</outline>
+</glyph>

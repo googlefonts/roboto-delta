@@ -16,10 +16,4 @@
 	</outline>
 	<anchor name="_top" x="154.7411768958" y="1456"/>
 	<anchor name="top" x="255.067874004" y="1928"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

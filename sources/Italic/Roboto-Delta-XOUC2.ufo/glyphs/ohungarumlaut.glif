@@ -6,10 +6,4 @@
 		<component base="o"/>
 		<component base="hungarumlautcomb" xOffset="609.32"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

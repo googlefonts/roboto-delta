@@ -7,10 +7,4 @@
 		<component base="jdotless" xOffset="1138"/>
 		<component base="idot" xOffset="1388"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

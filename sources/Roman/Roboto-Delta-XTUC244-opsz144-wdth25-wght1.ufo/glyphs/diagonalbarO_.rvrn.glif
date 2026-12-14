@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="diagonalbarO.rvrn" format="2">
+	<advance width="623"/>
+	<outline>
+		<contour>
+			<point x="105" y="-169" type="line"/>
+			<point x="114" y="-16" type="line"/>
+			<point x="295" y="13" type="line"/>
+			<point x="275" y="-169" type="line"/>
+		</contour>
+		<contour>
+			<point x="195" y="1591" type="line"/>
+			<point x="365" y="1591" type="line"/>
+			<point x="367" y="1496" type="line"/>
+			<point x="181" y="1450" type="line"/>
+		</contour>
+	</outline>
+</glyph>

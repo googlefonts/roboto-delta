@@ -25,43 +25,27 @@
 			<point x="583.3064476432" y="179"/>
 		</contour>
 		<contour>
-			<point x="875.6217196813" y="1112" type="line"/>
-			<point x="901.6217196813" y="1112" type="line"/>
 			<point x="906.935633723" y="1137" type="line"/>
-			<point x="1106.3607468464" y="1139" type="line"/>
-			<point x="1039.8305430437" y="826" type="line"/>
+			<point x="1106" y="1137" type="line"/>
+			<point x="1040" y="824" type="line"/>
 			<point x="860.4054299203" y="824" type="line"/>
-			<point x="863.5937783454" y="839" type="line"/>
-			<point x="817.5937783454" y="839" type="line"/>
 		</contour>
 		<contour>
 			<point x="17.2798643036" y="814" type="line"/>
 			<point x="85.935633723" y="1137" type="line"/>
 			<point x="287.935633723" y="1137" type="line"/>
-			<point x="282.6217196813" y="1112" type="line"/>
-			<point x="306.6217196813" y="1112" type="line"/>
-			<point x="248.5937783454" y="839" type="line"/>
-			<point x="224.5937783454" y="839" type="line"/>
 			<point x="219.2798643036" y="814" type="line"/>
 		</contour>
 		<contour>
-			<point x="785.2027149602" y="776" type="line"/>
-			<point x="850.2027149602" y="776" type="line"/>
-			<point x="853.3910633852" y="791" type="line"/>
-			<point x="1032.8161765086" y="793" type="line"/>
-			<point x="966.7110858292" y="482" type="line"/>
-			<point x="747.2859727058" y="480" type="line"/>
-			<point x="752.3873301859" y="504" type="line"/>
-			<point x="727.3873301859" y="504" type="line"/>
+			<point x="853" y="791" type="line"/>
+			<point x="1033" y="791" type="line"/>
+			<point x="967" y="480" type="line"/>
+			<point x="747" y="480" type="line"/>
 		</contour>
 		<contour>
 			<point x="-53.7140272942" y="480" type="line"/>
 			<point x="12.3910633852" y="791" type="line"/>
 			<point x="214.3910633852" y="791" type="line"/>
-			<point x="211.2027149602" y="776" type="line"/>
-			<point x="220.2027149602" y="776" type="line"/>
-			<point x="162.3873301859" y="504" type="line"/>
-			<point x="153.3873301859" y="504" type="line"/>
 			<point x="148.2859727058" y="480" type="line"/>
 		</contour>
 	</outline>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Edotaccent" format="2">
+	<unicode hex="0116"/>
+	<advance width="1744"/>
+	<outline>
+		<component base="E"/>
+		<component base="dotaccentcomb.case" xOffset="937"/>
+	</outline>
+	<anchor name="top" x="937" y="1879"/>
+</glyph>

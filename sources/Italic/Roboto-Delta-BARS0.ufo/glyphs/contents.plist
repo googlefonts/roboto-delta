@@ -6,6 +6,8 @@
 		<string>O_.glif</string>
 		<key>Oslash</key>
 		<string>O_slash.glif</string>
+		<key>Oslash.rvrn</key>
+		<string>O_slash.rvrn.glif</string>
 		<key>cent</key>
 		<string>cent.glif</string>
 		<key>coloncurrency</key>
@@ -14,8 +16,12 @@
 		<string>coloncurrency.rvrn.glif</string>
 		<key>diagonalbarO</key>
 		<string>diagonalbarO_.glif</string>
+		<key>diagonalbarO.rvrn</key>
+		<string>diagonalbarO_.rvrn.glif</string>
 		<key>diagonalbaro</key>
 		<string>diagonalbaro.glif</string>
+		<key>diagonalbaro.rvrn</key>
+		<string>diagonalbaro.rvrn.glif</string>
 		<key>dollar</key>
 		<string>dollar.glif</string>
 		<key>naira</key>
@@ -24,6 +30,8 @@
 		<string>o.glif</string>
 		<key>oslash</key>
 		<string>oslash.glif</string>
+		<key>oslash.rvrn</key>
+		<string>oslash.rvrn.glif</string>
 		<key>uni20B1</key>
 		<string>uni20B_1.glif</string>
 		<key>uni20B2</key>

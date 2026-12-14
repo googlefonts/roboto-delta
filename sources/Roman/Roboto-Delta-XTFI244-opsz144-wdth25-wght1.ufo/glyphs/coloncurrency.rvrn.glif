@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="coloncurrency.rvrn" format="2">
+	<advance width="514"/>
+	<outline>
+		<contour>
+			<point x="85" y="612" type="qcurve" smooth="yes"/>
+			<point x="85" y="844" type="line" smooth="yes"/>
+			<point x="85" y="1154"/>
+			<point x="162" y="1486"/>
+			<point x="286" y="1486" type="qcurve" smooth="yes"/>
+			<point x="411" y="1486"/>
+			<point x="483" y="1233"/>
+			<point x="483" y="1040" type="qcurve" smooth="yes"/>
+			<point x="483" y="990" type="line"/>
+			<point x="301" y="990" type="line"/>
+			<point x="301" y="1041" type="line" smooth="yes"/>
+			<point x="301" y="1161"/>
+			<point x="296" y="1332"/>
+			<point x="286" y="1332" type="qcurve" smooth="yes"/>
+			<point x="276" y="1332"/>
+			<point x="271" y="1085"/>
+			<point x="271" y="844" type="qcurve" smooth="yes"/>
+			<point x="271" y="592" type="line" smooth="yes"/>
+			<point x="271" y="369"/>
+			<point x="276" y="114"/>
+			<point x="286" y="114" type="qcurve" smooth="yes"/>
+			<point x="301" y="114"/>
+			<point x="306" y="293"/>
+			<point x="306" y="412" type="qcurve" smooth="yes"/>
+			<point x="306" y="466" type="line"/>
+			<point x="493" y="466" type="line"/>
+			<point x="493" y="426" type="line" smooth="yes"/>
+			<point x="493" y="241"/>
+			<point x="421" y="-30"/>
+			<point x="286" y="-30" type="qcurve" smooth="yes"/>
+			<point x="167" y="-30"/>
+			<point x="85" y="308"/>
+		</contour>
+		<contour>
+			<point x="263" y="4" type="line"/>
+			<point x="243" y="-125" type="line"/>
+			<point x="84" y="-125" type="line"/>
+			<point x="116" y="87" type="line"/>
+		</contour>
+		<contour>
+			<point x="305" y="1570" type="line"/>
+			<point x="284" y="1419" type="line"/>
+			<point x="126" y="1423" type="line"/>
+			<point x="147" y="1570" type="line"/>
+		</contour>
+		<contour>
+			<point x="455" y="22" type="line"/>
+			<point x="435" y="-125" type="line"/>
+			<point x="276" y="-125" type="line"/>
+			<point x="295" y="19" type="line"/>
+		</contour>
+		<contour>
+			<point x="487" y="1570" type="line"/>
+			<point x="455" y="1370" type="line"/>
+			<point x="308" y="1427" type="line"/>
+			<point x="329" y="1570" type="line"/>
+		</contour>
+	</outline>
+</glyph>

@@ -2,15 +2,9 @@
 <glyph name="umacron" format="2">
 	<unicode hex="016B"/>
 	<advance width="1138"/>
-	<anchor x="569" y="1382" name="top"/>
 	<outline>
 		<component base="u"/>
 		<component base="macroncomb" xOffset="569"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
+	<anchor name="top" x="569" y="1382"/>
 </glyph>

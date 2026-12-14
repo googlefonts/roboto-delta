@@ -7,10 +7,4 @@
 		<component base="ringcomb" xOffset="553"/>
 		<component base="acutecomb-stack" xOffset="553" yOffset="594"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<glyph name="ucyr" format="2">
-	<unicode hex="0443"/>
-	<advance width="504"/>
-	<anchor x="257" y="1052" name="top"/>
-	<outline>
-		<component base="y"/>
-	</outline>
-</glyph>

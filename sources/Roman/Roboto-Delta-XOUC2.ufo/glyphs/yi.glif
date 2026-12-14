@@ -2,15 +2,9 @@
 <glyph name="yi" format="2">
 	<unicode hex="0457"/>
 	<advance width="500"/>
-	<anchor x="250" y="1052" name="top"/>
 	<outline>
 		<component base="idotless"/>
 		<component base="yi-dieresiscomb" xOffset="250"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
+	<anchor name="top" x="250" y="1052"/>
 </glyph>

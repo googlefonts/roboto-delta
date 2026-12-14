@@ -6,10 +6,4 @@
 		<component base="Ecyr"/>
 		<component base="breve.cyrcomb.case" xOffset="474"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

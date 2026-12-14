@@ -34,11 +34,4 @@
 			<point x="937.1572401519" y="1298" type="line"/>
 		</contour>
 	</outline>
-	<guideline x="558.4349547248" y="683" angle="102" identifier="juO2xYoEN4"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

@@ -45,11 +45,4 @@
 		</contour>
 	</outline>
 	<anchor name="top" x="507" y="1052"/>
-	<guideline x="889" y="493" angle="90" identifier="9ss4WcbEUf"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

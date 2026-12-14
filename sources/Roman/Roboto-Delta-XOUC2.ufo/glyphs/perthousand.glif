@@ -8,10 +8,4 @@
 		<component base="zerosuperior" xOffset="1060" yOffset="-700"/>
 		<component base="zerosuperior" xOffset="1860" yOffset="-700"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

@@ -23,10 +23,4 @@
 	</outline>
 	<anchor name="_bottom" x="0" y="0"/>
 	<anchor name="bottom" x="0" y="-457"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

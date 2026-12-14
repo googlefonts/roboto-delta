@@ -7,10 +7,4 @@
 		<component base="z" xOffset="998"/>
 		<component base="caroncomb" xOffset="1327"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

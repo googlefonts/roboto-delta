@@ -25,43 +25,27 @@
 			<point x="562.7754521061" y="73"/>
 		</contour>
 		<contour>
-			<point x="721.8177599772" y="379" type="line"/>
-			<point x="745.8177599772" y="379" type="line"/>
 			<point x="748.5809952789" y="392" type="line"/>
-			<point x="947.7935518405" y="393" type="line"/>
-			<point x="931.0015834686" y="314" type="line"/>
+			<point x="948" y="391" type="line"/>
+			<point x="931" y="312" type="line"/>
 			<point x="751.7890269069" y="313" type="line"/>
-			<point x="753.2769228386" y="320" type="line"/>
-			<point x="709.2769228386" y="320" type="line"/>
 		</contour>
 		<contour>
 			<point x="-89.2109730931" y="313" type="line"/>
 			<point x="-72.4190047211" y="392" type="line"/>
 			<point x="129.5809952789" y="392" type="line"/>
-			<point x="126.8177599772" y="379" type="line"/>
-			<point x="136.8177599772" y="379" type="line"/>
-			<point x="124.2769228386" y="320" type="line"/>
-			<point x="114.2769228386" y="320" type="line"/>
 			<point x="112.7890269069" y="313" type="line"/>
 		</contour>
 		<contour>
-			<point x="701.6248866185" y="284" type="line"/>
-			<point x="745.6248866185" y="284" type="line"/>
-			<point x="747.3253391119" y="292" type="line"/>
-			<point x="926.5378956735" y="293" type="line"/>
-			<point x="909.7459273016" y="214" type="line"/>
-			<point x="690.5333707399" y="213" type="line"/>
-			<point x="693.08404948" y="225" type="line"/>
-			<point x="689.08404948" y="225" type="line"/>
+			<point x="747" y="292" type="line"/>
+			<point x="927" y="291" type="line"/>
+			<point x="910" y="212" type="line"/>
+			<point x="691" y="213" type="line"/>
 		</contour>
 		<contour>
 			<point x="-110.4666292601" y="213" type="line"/>
 			<point x="-93.6746608881" y="292" type="line"/>
 			<point x="108.3253391119" y="292" type="line"/>
-			<point x="106.6248866185" y="284" type="line"/>
-			<point x="116.6248866185" y="284" type="line"/>
-			<point x="104.08404948" y="225" type="line"/>
-			<point x="94.08404948" y="225" type="line"/>
 			<point x="91.5333707399" y="213" type="line"/>
 		</contour>
 	</outline>

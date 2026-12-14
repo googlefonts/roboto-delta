@@ -6,10 +6,4 @@
 		<component base="yu-dash" xOffset="249" yOffset="6"/>
 		<component base="o" xOffset="467" yOffset="6"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

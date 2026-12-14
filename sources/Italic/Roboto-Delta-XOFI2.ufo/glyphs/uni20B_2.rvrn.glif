@@ -4,23 +4,15 @@
 	<outline>
 		<contour>
 			<point x="171.8730763869" y="-190" type="line"/>
-			<point x="224.3745471194" y="57" type="line"/>
-			<point x="227.3503389828" y="71" type="line"/>
-			<point x="227.3503389828" y="71" type="line"/>
-			<point x="234.3503389828" y="71" type="line"/>
-			<point x="234.1377824211" y="70" type="line"/>
-			<point x="232.0122168044" y="60" type="line"/>
+			<point x="217" y="23" type="line"/>
+			<point x="225" y="26" type="line"/>
 			<point x="178.8730763869" y="-190" type="line"/>
 		</contour>
 		<contour>
-			<point x="507.2873307022" y="1388" type="line"/>
-			<point x="508.1375569489" y="1392" type="line"/>
-			<point x="510.2631225656" y="1402" type="line"/>
+			<point x="514" y="1429" type="line"/>
 			<point x="559.1511317497" y="1632" type="line"/>
 			<point x="566.1511317497" y="1632" type="line"/>
-			<point x="517.2631225656" y="1402" type="line"/>
-			<point x="514.4998872639" y="1389" type="line"/>
-			<point x="514.2873307022" y="1388" type="line"/>
+			<point x="521" y="1429" type="line"/>
 		</contour>
 		<contour>
 			<point x="646.6134615484" y="745" type="line"/>
