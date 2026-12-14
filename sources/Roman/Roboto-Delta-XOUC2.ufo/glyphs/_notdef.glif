@@ -27,10 +27,4 @@
 			<point x="719" y="30" type="line"/>
 		</contour>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

@@ -5,10 +5,4 @@
 		<component base="u"/>
 		<component base="cy-descendercomb" xOffset="899"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

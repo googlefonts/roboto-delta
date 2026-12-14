@@ -33,10 +33,4 @@
 	<anchor name="bottom" x="365.2588231042" y="0"/>
 	<anchor name="top" x="673.7411768958" y="1456"/>
 	<anchor name="engtail" x="709.2588231042" y="0"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

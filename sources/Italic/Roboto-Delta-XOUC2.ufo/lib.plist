@@ -4,13 +4,6 @@
 	<dict>
 		<key>com.typemytype.robofont.segmentType</key>
 		<string>qcurve</string>
-		<key>org.unifiedfontobject.normalizer.modTimes</key>
-		<string>version: 0.6.3
-1762738718.2 fontinfo.plist
-1762738718.2 groups.plist
-1760718441.6 kerning.plist
-1762739860.6 layercontents.plist
-1762738718.2 metainfo.plist</string>
 		<key>public.glyphOrder</key>
 		<array>
 			<string>.null</string>

@@ -184,6 +184,8 @@
 		<string>dblgravecomb.case.glif</string>
 		<key>diagonalbarO</key>
 		<string>diagonalbarO_.glif</string>
+		<key>diagonalbarO.rvrn</key>
+		<string>diagonalbarO_.rvrn.glif</string>
 		<key>diagonalbarl</key>
 		<string>diagonalbarl.glif</string>
 		<key>dieresis-stack.case</key>
@@ -304,7 +306,5 @@
 		<string>won.glif</string>
 		<key>won.rvrn</key>
 		<string>won.rvrn.glif</string>
-		<key>diagonalbarO.rvrn</key>
-		<string>diagonalbarO_.rvrn.glif</string>
 	</dict>
 </plist>

@@ -7,10 +7,4 @@
 		<component base="circumflexcomb-stack.case" xOffset="434"/>
 		<component base="gravecomb-stack.case" xOffset="846" yOffset="146"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

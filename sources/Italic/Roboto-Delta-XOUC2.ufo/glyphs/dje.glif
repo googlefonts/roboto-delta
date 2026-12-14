@@ -7,10 +7,4 @@
 		<component base="horizontalbarlc" xOffset="-3" yOffset="494"/>
 		<component base="engtail" xOffset="477"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

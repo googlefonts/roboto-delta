@@ -2,15 +2,9 @@
 <glyph name="iukran" format="2">
 	<unicode hex="0456"/>
 	<advance width="500"/>
-	<anchor x="250" y="1052" name="top"/>
 	<outline>
 		<component base="idotless"/>
 		<component base="idot" xOffset="250"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
+	<anchor name="top" x="250" y="1052"/>
 </glyph>

@@ -6,10 +6,4 @@
 		<component base="l"/>
 		<component base="dotaccentcomb" xOffset="699" yOffset="-769"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

@@ -6,10 +6,4 @@
 		<component base="a"/>
 		<component base="macroncomb" xOffset="553"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

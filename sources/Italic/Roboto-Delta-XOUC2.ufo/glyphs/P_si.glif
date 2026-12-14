@@ -32,10 +32,4 @@
 			<point x="500.9917418671" y="361" type="qcurve"/>
 		</contour>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

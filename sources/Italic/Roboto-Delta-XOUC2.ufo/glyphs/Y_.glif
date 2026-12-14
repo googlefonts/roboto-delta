@@ -25,10 +25,4 @@
 	<anchor name="bottom" x="236.2588231042" y="0"/>
 	<anchor name="top" x="546.9537334574" y="1457"/>
 	<anchor name="tonos" x="-101.4554296622" y="1074"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

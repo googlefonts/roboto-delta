@@ -2,14 +2,8 @@
 <glyph name="ucyr" format="2">
 	<unicode hex="0443"/>
 	<advance width="942"/>
-	<anchor x="478" y="1052" name="top"/>
 	<outline>
 		<component base="y"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
+	<anchor name="top" x="478" y="1052"/>
 </glyph>

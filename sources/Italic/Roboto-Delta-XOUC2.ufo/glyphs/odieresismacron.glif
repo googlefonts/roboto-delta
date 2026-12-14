@@ -7,10 +7,4 @@
 		<component base="dieresiscomb-stack" xOffset="581"/>
 		<component base="macroncomb-stack" xOffset="581" yOffset="373"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

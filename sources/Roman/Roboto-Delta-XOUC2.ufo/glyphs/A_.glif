@@ -30,10 +30,4 @@
 	<anchor name="ogonek" x="864" y="0"/>
 	<anchor name="top" x="434" y="1456"/>
 	<anchor name="tonos" x="161" y="1074"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

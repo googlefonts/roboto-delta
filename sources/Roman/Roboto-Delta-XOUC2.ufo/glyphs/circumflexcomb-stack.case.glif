@@ -14,10 +14,4 @@
 	<anchor name="_top" x="0" y="1456"/>
 	<anchor name="top" x="0" y="1862"/>
 	<anchor name="topright" x="412" y="1602"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

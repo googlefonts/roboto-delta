@@ -12,49 +12,6 @@
 		<integer>-500</integer>
 		<key>familyName</key>
 		<string>Roboto Delta</string>
-		<key>guidelines</key>
-		<array>
-			<dict>
-				<key>angle</key>
-				<integer>0</integer>
-				<key>identifier</key>
-				<string>mrGy2kj0o8</string>
-				<key>x</key>
-				<integer>1356</integer>
-				<key>y</key>
-				<integer>347</integer>
-			</dict>
-			<dict>
-				<key>angle</key>
-				<integer>0</integer>
-				<key>identifier</key>
-				<string>i9V2ZaNndc</string>
-				<key>x</key>
-				<integer>198</integer>
-				<key>y</key>
-				<integer>1106</integer>
-			</dict>
-			<dict>
-				<key>angle</key>
-				<integer>0</integer>
-				<key>identifier</key>
-				<string>eEyuHUxEgW</string>
-				<key>x</key>
-				<integer>1364</integer>
-				<key>y</key>
-				<integer>168</integer>
-			</dict>
-			<dict>
-				<key>angle</key>
-				<integer>0</integer>
-				<key>identifier</key>
-				<string>W42ktenXJp</string>
-				<key>x</key>
-				<integer>725</integer>
-				<key>y</key>
-				<integer>1296</integer>
-			</dict>
-		</array>
 		<key>italicAngle</key>
 		<integer>-12</integer>
 		<key>macintoshFONDName</key>

@@ -27,10 +27,4 @@
 	<anchor name="bottom" x="334.2588231042" y="0"/>
 	<anchor name="top" x="557.8683259811" y="1052"/>
 	<anchor name="cy_descender" x="610.2588231042" y="0"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

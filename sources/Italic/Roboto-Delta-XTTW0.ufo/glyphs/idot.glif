@@ -17,10 +17,4 @@
 		</contour>
 	</outline>
 	<anchor name="_top" x="68.6095028769" y="1052"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>0,0.1,1,0.2</string>
-		</dict>
-	</lib>
 </glyph>

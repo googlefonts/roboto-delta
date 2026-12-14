@@ -17,10 +17,4 @@
 	<anchor name="top" x="328.7411768958" y="1456"/>
 	<anchor name="topright" x="583.8683259811" y="1052"/>
 	<anchor name="slash" x="174" y="728"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

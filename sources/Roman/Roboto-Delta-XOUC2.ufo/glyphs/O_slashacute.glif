@@ -7,10 +7,4 @@
 		<component base="diagonalbarO" xOffset="311.5" yOffset="-6.5"/>
 		<component base="acutecomb.case" xOffset="543"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

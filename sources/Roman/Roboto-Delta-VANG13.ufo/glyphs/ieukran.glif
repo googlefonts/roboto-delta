@@ -2,7 +2,6 @@
 <glyph name="ieukran" format="2">
 	<unicode hex="0454"/>
 	<advance width="1068"/>
-	<anchor x="510" y="1082" name="top"/>
 	<outline>
 		<contour>
 			<point x="34.742777474" y="510" type="qcurve" smooth="yes"/>
@@ -45,5 +44,5 @@
 			<point x="120.3537088734" y="465" type="line"/>
 		</contour>
 	</outline>
-	<guideline x="138.5157687368" y="548" angle="103" identifier="n4jm0tBg3Y"/>
+	<anchor name="top" x="510" y="1082"/>
 </glyph>

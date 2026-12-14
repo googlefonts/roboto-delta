@@ -5,10 +5,4 @@
 		<component base="O"/>
 		<component base="diagonalbarO.rvrn" xOffset="311.5" yOffset="-6.5"/>
 	</outline>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

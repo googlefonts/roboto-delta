@@ -30,12 +30,4 @@
 			<point x="367.2141400303" y="315" type="qcurve" smooth="yes"/>
 		</contour>
 	</outline>
-	<guideline x="36.7722851689" y="901" angle="0" identifier="i9jYwjBDP4"/>
-	<guideline x="-36.7722851689" y="555" angle="0" identifier="T8KKW8oxop"/>
-	<lib>
-		<dict>
-			<key>public.markColor</key>
-			<string>1,1,1,0</string>
-		</dict>
-	</lib>
 </glyph>

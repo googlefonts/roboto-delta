@@ -12,29 +12,6 @@
 		<integer>-500</integer>
 		<key>familyName</key>
 		<string>Roboto Delta</string>
-		<key>guidelines</key>
-		<array>
-			<dict>
-				<key>angle</key>
-				<integer>0</integer>
-				<key>identifier</key>
-				<string>PqnVMQbfMa</string>
-				<key>x</key>
-				<integer>-47</integer>
-				<key>y</key>
-				<integer>-30</integer>
-			</dict>
-			<dict>
-				<key>angle</key>
-				<integer>0</integer>
-				<key>identifier</key>
-				<string>uqWx0o2dMm</string>
-				<key>x</key>
-				<integer>-39</integer>
-				<key>y</key>
-				<integer>1586</integer>
-			</dict>
-		</array>
 		<key>italicAngle</key>
 		<integer>-12</integer>
 		<key>note</key>
