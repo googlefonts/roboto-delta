@@ -1720,6 +1720,81 @@
     </mappings>
   </axes>
   
+  <rules processing="first">
+    <rule name="bars-alternates">
+      <!-- Region 1 A + Region 2 A | user opsz 8 to 18 -->
+      <conditionset>
+        <condition name="opsz" minimum="-1" maximum="0.08941650390625"/>
+        <condition name="wght" minimum="600" maximum="1000"/>
+        <condition name="wdth" minimum="25" maximum="100"/>
+      </conditionset>
+      <!-- Region 1 B | user opsz 18 to 36 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.08941650390625" maximum="0.491943359375"/>
+        <condition name="wght" minimum="400" maximum="1000"/>
+        <condition name="wdth" minimum="25" maximum="50"/>
+      </conditionset>
+      <!-- Region 1 C + Region 2 C | user opsz 36 to 72 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.491943359375" maximum="0.83245849609375"/>
+        <condition name="wght" minimum="300" maximum="1000"/>
+        <condition name="wdth" minimum="25" maximum="99.9954223632812"/>
+      </conditionset>
+      <!-- Region 1 D | user opsz 72 to 144 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.8325" maximum="1"/>
+        <condition name="wght" minimum="1" maximum="1000"/>
+        <condition name="wdth" minimum="25" maximum="49.993896484375"/>
+      </conditionset>
+      <!-- Region 2 B | user opsz 18 to 36 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.08941650390625" maximum="0.491943359375"/>
+        <condition name="wght" minimum="300" maximum="1000"/>
+        <condition name="wdth" minimum="50" maximum="99.9954223632812"/>
+      </conditionset>
+      <!-- Region 2 D | user opsz 72 to 144 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.8325" maximum="1"/>
+        <condition name="wght" minimum="500" maximum="1000"/>
+        <condition name="wdth" minimum="50" maximum="119.99658203125"/>
+      </conditionset>
+      <!-- Region 3 A | user opsz 8 to 18 -->
+      <conditionset>
+        <condition name="opsz" minimum="-1" maximum="0.08935546875"/>
+        <condition name="wght" minimum="401" maximum="1000"/>
+        <condition name="wdth" minimum="100" maximum="151"/>
+      </conditionset>
+      <!-- Region 3B + Region 3 C | user opsz 18 to 72 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.08941650390625" maximum="0.83245849609375"/>
+        <condition name="wght" minimum="600" maximum="1000"/>
+        <condition name="wdth" minimum="100" maximum="151"/>
+      </conditionset>
+      <!-- Region 3 D | user opsz 72 to 144 -->
+      <conditionset>
+        <condition name="opsz" minimum="0.8325" maximum="1"/>
+        <condition name="wght" minimum="700" maximum="1000"/>
+        <condition name="wdth" minimum="120" maximum="151"/>
+      </conditionset>
+
+      <sub name="dollar" with="dollar.rvrn"/>
+      <sub name="cent" with="cent.rvrn"/>
+      <sub name="coloncurrency" with="coloncurrency.rvrn"/>
+      <sub name="naira" with="naira.rvrn"/>
+      <sub name="won" with="won.rvrn"/>
+      <sub name="uni20B1" with="uni20B1.rvrn"/>
+      <sub name="uni20B2" with="uni20B2.rvrn"/>
+      <sub name="uni20B5" with="uni20B5.rvrn"/>
+      <sub name="hryvnia" with="hryvnia.rvrn"/>
+      <sub name="Oslash" with="Oslash.rvrn"/>
+      <sub name="oslash" with="oslash.rvrn"/>
+      <sub name="Oslashacute" with="Oslashacute.rvrn"/>
+      <sub name="oslashacute" with="oslashacute.rvrn"/>
+      <sub name="diagonalbarO" with="diagonalbarO.rvrn"/>
+      <sub name="diagonalbaro" with="diagonalbaro.rvrn"/>
+    </rule>
+  </rules>
+  
   <sources>
     <source filename="Roboto-Delta-wght400.ufo" familyname="Roboto Delta" stylename="Regular">
       <kerning mute="0" />
@@ -4943,81 +5018,6 @@
       </location>
     </source>
   </sources>
-
-  <rules processing="first">
-    <rule name="bars-alternates">
-      <!-- Region 1 A + Region 2 A | user opsz 8 to 18 -->
-      <conditionset>
-        <condition name="opsz" minimum="-1" maximum="0.08941650390625"/>
-        <condition name="wght" minimum="600" maximum="1000"/>
-        <condition name="wdth" minimum="25" maximum="100"/>
-      </conditionset>
-      <!-- Region 1 B | user opsz 18 to 36 -->
-      <conditionset>
-        <condition name="opsz" minimum="0.08941650390625" maximum="0.491943359375"/>
-        <condition name="wght" minimum="400" maximum="1000"/>
-        <condition name="wdth" minimum="25" maximum="50"/>
-      </conditionset>
-      <!-- Region 1 C + Region 2 C | user opsz 36 to 72 -->
-      <conditionset>
-        <condition name="opsz" minimum="0.491943359375" maximum="0.83245849609375"/>
-        <condition name="wght" minimum="300" maximum="1000"/>
-        <condition name="wdth" minimum="25" maximum="99.9954223632812"/>
-      </conditionset>
-      <!-- Region 1 D | user opsz 72 to 144 -->
-      <conditionset>
-        <condition name="opsz" minimum="0.8325" maximum="1"/>
-        <condition name="wght" minimum="1" maximum="1000"/>
-        <condition name="wdth" minimum="25" maximum="49.993896484375"/>
-      </conditionset>
-      <!-- Region 2 B | user opsz 18 to 36 -->
-      <conditionset>
-        <condition name="opsz" minimum="0.08941650390625" maximum="0.491943359375"/>
-        <condition name="wght" minimum="300" maximum="1000"/>
-        <condition name="wdth" minimum="50" maximum="99.9954223632812"/>
-      </conditionset>
-      <!-- Region 2 D | user opsz 72 to 144 -->
-      <conditionset>
-        <condition name="opsz" minimum="0.8325" maximum="1"/>
-        <condition name="wght" minimum="500" maximum="1000"/>
-        <condition name="wdth" minimum="50" maximum="119.99658203125"/>
-      </conditionset>
-      <!-- Region 3 A | user opsz 8 to 18 -->
-      <conditionset>
-        <condition name="opsz" minimum="-1" maximum="0.08935546875"/>
-        <condition name="wght" minimum="401" maximum="1000"/>
-        <condition name="wdth" minimum="100" maximum="151"/>
-      </conditionset>
-      <!-- Region 3B + Region 3 C | user opsz 18 to 72 -->
-      <conditionset>
-        <condition name="opsz" minimum="0.08941650390625" maximum="0.83245849609375"/>
-        <condition name="wght" minimum="600" maximum="1000"/>
-        <condition name="wdth" minimum="100" maximum="151"/>
-      </conditionset>
-      <!-- Region 3 D | user opsz 72 to 144 -->
-      <conditionset>
-        <condition name="opsz" minimum="0.8325" maximum="1"/>
-        <condition name="wght" minimum="700" maximum="1000"/>
-        <condition name="wdth" minimum="120" maximum="151"/>
-      </conditionset>
-
-      <sub name="dollar" with="dollar.rvrn"/>
-      <sub name="cent" with="cent.rvrn"/>
-      <sub name="coloncurrency" with="coloncurrency.rvrn"/>
-      <sub name="naira" with="naira.rvrn"/>
-      <sub name="won" with="won.rvrn"/>
-      <sub name="uni20B1" with="uni20B1.rvrn"/>
-      <sub name="uni20B2" with="uni20B2.rvrn"/>
-      <sub name="uni20B5" with="uni20B5.rvrn"/>
-      <sub name="hryvnia" with="hryvnia.rvrn"/>
-      <sub name="Oslash" with="Oslash.rvrn"/>
-      <sub name="oslash" with="oslash.rvrn"/>
-      <sub name="Oslashacute" with="Oslashacute.rvrn"/>
-      <sub name="oslashacute" with="oslashacute.rvrn"/>
-      <sub name="diagonalbarO" with="diagonalbarO.rvrn"/>
-      <sub name="diagonalbaro" with="diagonalbaro.rvrn"/>
-    </rule>
-  </rules>
 
   <lib>
     <dict>
