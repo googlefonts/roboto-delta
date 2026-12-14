@@ -2100,5 +2100,13 @@
 		<string>zhedescender.glif</string>
 		<key>zhedieresiscyr</key>
 		<string>zhedieresiscyr.glif</string>
+		<key>Oslash.rvrn</key>
+		<string>O_slash.rvrn.glif</string>
+		<key>oslash.rvrn</key>
+		<string>oslash.rvrn.glif</string>
+		<key>Oslashacute.rvrn</key>
+		<string>O_slashacute.rvrn.glif</string>
+		<key>oslashacute.rvrn</key>
+		<string>oslashacute.rvrn.glif</string>
 	</dict>
 </plist>

@@ -159,6 +159,9 @@
 			<string>commaaccent.case</string>
 			<string>brevebelow.case</string>
 			<string>macronbelow.case</string>
+			<string>Oslash.rvrn</string>
+			<string>Oslashacute.rvrn</string>
+			<string>diagonalbarO.rvrn</string>
 		</array>
 	</dict>
 </plist>

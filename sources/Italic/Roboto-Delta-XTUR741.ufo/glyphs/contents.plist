@@ -294,5 +294,11 @@
 		<string>tildecombstack.case.glif</string>
 		<key>tonoscomb.case</key>
 		<string>tonoscomb.case.glif</string>
+		<key>Oslash.rvrn</key>
+		<string>O_slash.rvrn.glif</string>
+		<key>Oslashacute.rvrn</key>
+		<string>O_slashacute.rvrn.glif</string>
+		<key>diagonalbarO.rvrn</key>
+		<string>diagonalbarO_.rvrn.glif</string>
 	</dict>
 </plist>

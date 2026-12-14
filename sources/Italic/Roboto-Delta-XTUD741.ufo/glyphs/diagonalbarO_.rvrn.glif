@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="diagonalbarO.rvrn" format="2">
+	<advance width="623"/>
+	<outline>
+		<contour>
+			<point x="-179.1609733512" y="-129" type="line"/>
+			<point x="-84.4371044555" y="72" type="line"/>
+			<point x="68.6983027627" y="35" type="line"/>
+			<point x="-9.1609733512" y="-129" type="line"/>
+		</contour>
+		<contour>
+			<point x="636.9242086529" y="1598" type="line"/>
+			<point x="807.9242086529" y="1598" type="line"/>
+			<point x="716.4756791273" y="1403" type="line"/>
+			<point x="560.1277153474" y="1439" type="line"/>
+		</contour>
+	</outline>
+</glyph>

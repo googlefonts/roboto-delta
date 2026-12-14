@@ -304,5 +304,7 @@
 		<string>won.glif</string>
 		<key>won.rvrn</key>
 		<string>won.rvrn.glif</string>
+		<key>diagonalbarO.rvrn</key>
+		<string>diagonalbarO_.rvrn.glif</string>
 	</dict>
 </plist>
