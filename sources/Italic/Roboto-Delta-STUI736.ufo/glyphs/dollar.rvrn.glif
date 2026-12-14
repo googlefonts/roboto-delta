@@ -49,14 +49,10 @@
 		<contour>
 			<point x="245.1242076203" y="-170" type="line"/>
 			<point x="302.0893661479" y="98" type="line"/>
-			<point x="438.0893661479" y="98" type="line"/>
-			<point x="434.2633480378" y="80" type="line"/>
 			<point x="446.1377824211" y="70" type="line"/>
 			<point x="395.1242076203" y="-170" type="line"/>
 		</contour>
 		<contour>
-			<point x="585.8236429071" y="1367" type="line"/>
-			<point x="589.8622175789" y="1386" type="line"/>
 			<point x="577.9877831956" y="1396" type="line"/>
 			<point x="618.3735299129" y="1586" type="line"/>
 			<point x="768.3735299129" y="1586" type="line"/>

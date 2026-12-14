@@ -27,44 +27,28 @@
 			<point x="840.1332574875" y="-10" type="line"/>
 		</contour>
 		<contour>
-			<point x="2762.3032807059" y="1007" type="line"/>
-			<point x="2774.3032807059" y="1007" type="line"/>
-			<point x="2776.4288463226" y="1017" type="line"/>
-			<point x="3138.853959446" y="1019" type="line"/>
-			<point x="3109.7337104972" y="882" type="line"/>
-			<point x="2747.3085973738" y="880" type="line"/>
-			<point x="2748.3713801822" y="885" type="line"/>
-			<point x="2736.3713801822" y="885" type="line"/>
+			<point x="2816" y="1017" type="line"/>
+			<point x="3139" y="1017" type="line"/>
+			<point x="3110" y="880" type="line"/>
+			<point x="2723" y="880" type="line"/>
 		</contour>
 		<contour>
-			<point x="80.3085973738" y="880" type="line"/>
-			<point x="109.4288463226" y="1017" type="line"/>
-			<point x="514.4288463226" y="1017" type="line"/>
-			<point x="512.3032807059" y="1007" type="line"/>
-			<point x="526.3032807059" y="1007" type="line"/>
-			<point x="500.3713801822" y="885" type="line"/>
-			<point x="486.3713801822" y="885" type="line"/>
-			<point x="485.3085973738" y="880" type="line"/>
+			<point x="80" y="880" type="line"/>
+			<point x="109" y="1017" type="line"/>
+			<point x="487" y="1017" type="line"/>
+			<point x="528" y="880" type="line"/>
 		</contour>
 		<contour>
-			<point x="2536.8457013131" y="652" type="line"/>
-			<point x="2559.8457013131" y="652" type="line"/>
-			<point x="2560.9084841214" y="657" type="line"/>
-			<point x="2963.3335972448" y="659" type="line"/>
-			<point x="2934.213348296" y="522" type="line"/>
-			<point x="2531.7882351726" y="520" type="line"/>
-			<point x="2533.9138007893" y="530" type="line"/>
-			<point x="2510.9138007893" y="530" type="line"/>
+			<point x="2572" y="657" type="line"/>
+			<point x="2963" y="657" type="line"/>
+			<point x="2934" y="520" type="line"/>
+			<point x="2479" y="520" type="line"/>
 		</contour>
 		<contour>
-			<point x="104.7882351726" y="520" type="line"/>
-			<point x="133.9084841214" y="657" type="line"/>
-			<point x="598.9084841214" y="657" type="line"/>
-			<point x="597.8457013131" y="652" type="line"/>
-			<point x="613.8457013131" y="652" type="line"/>
-			<point x="587.9138007893" y="530" type="line"/>
-			<point x="571.9138007893" y="530" type="line"/>
-			<point x="569.7882351726" y="520" type="line"/>
+			<point x="105" y="520" type="line"/>
+			<point x="134" y="657" type="line"/>
+			<point x="594" y="657" type="line"/>
+			<point x="635" y="520" type="line"/>
 		</contour>
 	</outline>
 </glyph>

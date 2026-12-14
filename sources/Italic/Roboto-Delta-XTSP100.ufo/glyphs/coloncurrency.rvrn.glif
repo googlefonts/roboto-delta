@@ -37,42 +37,26 @@
 			<point x="120.7262440986" y="308"/>
 		</contour>
 		<contour>
-			<point x="473.741402368" y="134" type="line"/>
-			<point x="441.8238683794" y="45" type="line"/>
 			<point x="442.0848412143" y="18" type="line"/>
 			<point x="391.6892528955" y="-125" type="line"/>
 			<point x="232.6892528955" y="-125" type="line"/>
 			<point x="312.7270358329" y="101" type="line"/>
-			<point x="332.2535064363" y="127" type="line"/>
-			<point x="335.741402368" y="134" type="line"/>
 		</contour>
 		<contour>
 			<point x="993.9726249262" y="1570" type="line"/>
 			<point x="942.3644800457" y="1426" type="line"/>
-			<point x="924.9007922506" y="1405" type="line"/>
-			<point x="915.5868782089" y="1380" type="line"/>
-			<point x="777.5868782089" y="1380" type="line"/>
-			<point x="787.3259053739" y="1407" type="line"/>
 			<point x="785.2147062924" y="1430" type="line"/>
 			<point x="835.9726249262" y="1570" type="line"/>
 		</contour>
 		<contour>
-			<point x="724.8382349145" y="78" type="line"/>
-			<point x="712.761085571" y="40" type="line"/>
 			<point x="713.4471715293" y="15" type="line"/>
 			<point x="663.6892528955" y="-125" type="line"/>
 			<point x="504.6892528955" y="-125" type="line"/>
 			<point x="552.8095018443" y="12" type="line"/>
-			<point x="572.3359724477" y="38" type="line"/>
-			<point x="587.8382349145" y="78" type="line"/>
 		</contour>
 		<contour>
 			<point x="1265.9726249262" y="1570" type="line"/>
 			<point x="1192.3115388388" y="1374" type="line"/>
-			<point x="1174.4227379204" y="1351" type="line"/>
-			<point x="1171.2971723037" y="1341" type="line"/>
-			<point x="1034.2971723037" y="1341" type="line"/>
-			<point x="1060.1761316206" y="1411" type="line"/>
 			<point x="1057.427262854" y="1431" type="line"/>
 			<point x="1107.9726249262" y="1570" type="line"/>
 		</contour>

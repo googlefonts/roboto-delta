@@ -5,22 +5,14 @@
 		<contour>
 			<point x="265.8730763869" y="-190" type="line"/>
 			<point x="314.123415886" y="37" type="line"/>
-			<point x="330.0992077494" y="51" type="line"/>
-			<point x="335.4131217911" y="76" type="line"/>
-			<point x="500.4131217911" y="76" type="line"/>
-			<point x="494.8866511877" y="50" type="line"/>
 			<point x="504.761085571" y="40" type="line"/>
 			<point x="455.8730763869" y="-190" type="line"/>
 		</contour>
 		<contour>
-			<point x="609.6110863455" y="1366" type="line"/>
-			<point x="615.1375569489" y="1392" type="line"/>
 			<point x="607.2631225656" y="1402" type="line"/>
 			<point x="645.5233036662" y="1582" type="line"/>
 			<point x="825.5233036662" y="1582" type="line"/>
 			<point x="787.2631225656" y="1402" type="line"/>
-			<point x="779.4998872639" y="1389" type="line"/>
-			<point x="774.6110863455" y="1366" type="line"/>
 		</contour>
 		<contour>
 			<point x="736.6725111574" y="463" type="qcurve" smooth="yes"/>
