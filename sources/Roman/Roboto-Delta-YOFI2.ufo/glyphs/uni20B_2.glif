@@ -33,20 +33,20 @@
 			<point x="94" y="278"/>
 			<point x="94" y="542" type="qcurve" smooth="yes"/>
 			<point x="94" y="897" type="line" smooth="yes"/>
-			<point x="94" y="1180"/>
-			<point x="336" y="1485"/>
-			<point x="557" y="1485" type="qcurve" smooth="yes"/>
-			<point x="755" y="1485"/>
-			<point x="993" y="1264"/>
+			<point x="94" y="1172"/>
+			<point x="336" y="1458"/>
+			<point x="557" y="1458" type="qcurve" smooth="yes"/>
+			<point x="755" y="1458"/>
+			<point x="993" y="1256"/>
 			<point x="993" y="1055" type="qcurve" smooth="yes"/>
 			<point x="993" y="1013" type="line"/>
 			<point x="803" y="1013" type="line"/>
 			<point x="803" y="1051" type="line" smooth="yes"/>
-			<point x="803" y="1262"/>
-			<point x="666" y="1478"/>
-			<point x="557" y="1478" type="qcurve" smooth="yes"/>
-			<point x="428" y="1478"/>
-			<point x="288" y="1175"/>
+			<point x="803" y="1254"/>
+			<point x="666" y="1451"/>
+			<point x="557" y="1451" type="qcurve" smooth="yes"/>
+			<point x="428" y="1451"/>
+			<point x="288" y="1167"/>
 			<point x="288" y="899" type="qcurve" smooth="yes"/>
 			<point x="288" y="544" type="line" smooth="yes"/>
 			<point x="288" y="280"/>
