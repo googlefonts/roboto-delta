@@ -4,24 +4,24 @@
 	<advance width="1040"/>
 	<outline>
 		<contour>
-			<point x="526.9574780638" y="-190" type="line"/>
-			<point x="514.0127565809" y="57" type="line"/>
-			<point x="531.2790476709" y="71" type="line"/>
-			<point x="497.8952922676" y="708" type="line"/>
-			<point x="627.8952922676" y="708" type="line"/>
-			<point x="661.3314554502" y="70" type="line"/>
-			<point x="683.855533243" y="60" type="line"/>
-			<point x="696.9574780638" y="-190" type="line"/>
+			<point x="535.9093224781" y="-170" type="line"/>
+			<point x="524.0127565808" y="57" type="line"/>
+			<point x="528.2790476709" y="71" type="line"/>
+			<point x="494.8952922676" y="708" type="line"/>
+			<point x="630.8952922676" y="708" type="line"/>
+			<point x="664.3314554502" y="70" type="line"/>
+			<point x="673.855533243" y="60" type="line"/>
+			<point x="685.9093224781" y="-170" type="line"/>
 		</contour>
 		<contour>
-			<point x="497.8952922676" y="708" type="line"/>
-			<point x="462.048371238" y="1392" type="line"/>
-			<point x="446.5242934452" y="1402" type="line"/>
-			<point x="434.4705042101" y="1632" type="line"/>
-			<point x="594.4705042101" y="1632" type="line"/>
-			<point x="606.5242934452" y="1402" type="line"/>
-			<point x="592.2055945759" y="1389" type="line"/>
-			<point x="627.8952922676" y="708" type="line"/>
+			<point x="494.8952922676" y="708" type="line"/>
+			<point x="459.048371238" y="1392" type="line"/>
+			<point x="451.5242934452" y="1402" type="line"/>
+			<point x="441.8812620571" y="1586" type="line"/>
+			<point x="591.8812620571" y="1586" type="line"/>
+			<point x="601.5242934452" y="1402" type="line"/>
+			<point x="595.2055945758" y="1389" type="line"/>
+			<point x="630.8952922676" y="708" type="line"/>
 		</contour>
 		<contour>
 			<point x="993.9562044341" y="745" type="line"/>
