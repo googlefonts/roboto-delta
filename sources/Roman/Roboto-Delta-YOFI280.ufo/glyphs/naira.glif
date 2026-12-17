@@ -22,42 +22,42 @@
 			<point x="769" y="1456" type="line"/>
 		</contour>
 		<contour>
-			<point x="549" y="737" type="line"/>
+			<point x="543" y="737" type="line"/>
 			<point x="840" y="737" type="line"/>
 			<point x="840" y="742" type="line"/>
-			<point x="1032" y="744" type="line"/>
-			<point x="1032" y="370" type="line"/>
+			<point x="1032" y="742" type="line"/>
+			<point x="1032" y="368" type="line"/>
 			<point x="840" y="368" type="line"/>
 			<point x="840" y="378" type="line"/>
-			<point x="549" y="378" type="line"/>
+			<point x="543" y="378" type="line"/>
 		</contour>
 		<contour>
 			<point x="-8" y="368" type="line"/>
 			<point x="-8" y="742" type="line"/>
 			<point x="174" y="742" type="line"/>
 			<point x="174" y="737" type="line"/>
-			<point x="549" y="737" type="line"/>
-			<point x="549" y="378" type="line"/>
+			<point x="543" y="737" type="line"/>
+			<point x="543" y="378" type="line"/>
 			<point x="174" y="378" type="line"/>
 			<point x="174" y="368" type="line"/>
 		</contour>
 		<contour>
-			<point x="536" y="1051" type="line"/>
+			<point x="543" y="1051" type="line"/>
 			<point x="840" y="1051" type="line"/>
 			<point x="840" y="1061" type="line"/>
-			<point x="1032" y="1063" type="line"/>
-			<point x="1032" y="688" type="line"/>
+			<point x="1032" y="1061" type="line"/>
+			<point x="1032" y="686" type="line"/>
 			<point x="840" y="686" type="line"/>
 			<point x="840" y="691" type="line"/>
-			<point x="536" y="691" type="line"/>
+			<point x="543" y="691" type="line"/>
 		</contour>
 		<contour>
 			<point x="-8" y="686" type="line"/>
 			<point x="-8" y="1061" type="line"/>
 			<point x="174" y="1061" type="line"/>
 			<point x="174" y="1051" type="line"/>
-			<point x="536" y="1051" type="line"/>
-			<point x="536" y="691" type="line"/>
+			<point x="543" y="1051" type="line"/>
+			<point x="543" y="691" type="line"/>
 			<point x="174" y="691" type="line"/>
 			<point x="174" y="686" type="line"/>
 		</contour>
