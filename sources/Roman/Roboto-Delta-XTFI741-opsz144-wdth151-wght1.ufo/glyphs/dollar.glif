@@ -22,7 +22,7 @@
 			<point x="49" y="1099" type="qcurve" smooth="yes"/>
 			<point x="49" y="1254"/>
 			<point x="506" y="1458"/>
-			<point x="968.9982487567" y="1458" type="qcurve" smooth="yes"/>
+			<point x="969" y="1458" type="qcurve" smooth="yes"/>
 			<point x="1434" y="1458"/>
 			<point x="1852" y="1236"/>
 			<point x="1852" y="1076" type="qcurve" smooth="yes"/>

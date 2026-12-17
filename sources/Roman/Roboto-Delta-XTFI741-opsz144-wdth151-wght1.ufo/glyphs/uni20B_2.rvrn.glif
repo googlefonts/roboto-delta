@@ -3,16 +3,16 @@
 	<advance width="2131"/>
 	<outline>
 		<contour>
-			<point x="1017" y="-190" type="line"/>
-			<point x="1017" y="58" type="line"/>
-			<point x="1187" y="58" type="line"/>
-			<point x="1187" y="-190" type="line"/>
+			<point x="1027" y="-170" type="line"/>
+			<point x="1027" y="58" type="line"/>
+			<point x="1177" y="58" type="line"/>
+			<point x="1177" y="-170" type="line"/>
 		</contour>
 		<contour>
-			<point x="1020" y="1396" type="line"/>
-			<point x="1020" y="1632" type="line"/>
-			<point x="1180" y="1632" type="line"/>
-			<point x="1180" y="1396" type="line"/>
+			<point x="1025" y="1377" type="line"/>
+			<point x="1025" y="1586" type="line"/>
+			<point x="1175" y="1586" type="line"/>
+			<point x="1175" y="1377" type="line"/>
 		</contour>
 		<contour>
 			<point x="2086" y="745" type="line"/>
@@ -24,20 +24,20 @@
 			<point x="64" y="278"/>
 			<point x="64" y="542" type="qcurve" smooth="yes"/>
 			<point x="64" y="897" type="line" smooth="yes"/>
-			<point x="64" y="1180"/>
-			<point x="592" y="1485"/>
-			<point x="1088" y="1485" type="qcurve" smooth="yes"/>
-			<point x="1560" y="1485"/>
-			<point x="2083" y="1264"/>
+			<point x="64" y="1172"/>
+			<point x="592" y="1458"/>
+			<point x="1088" y="1458" type="qcurve" smooth="yes"/>
+			<point x="1560" y="1458"/>
+			<point x="2083" y="1256"/>
 			<point x="2083" y="1055" type="qcurve" smooth="yes"/>
 			<point x="2083" y="1011" type="line"/>
 			<point x="1894" y="1011" type="line"/>
 			<point x="1894" y="1051" type="line" smooth="yes"/>
-			<point x="1894" y="1173"/>
-			<point x="1487" y="1328"/>
-			<point x="1088" y="1328" type="qcurve" smooth="yes"/>
-			<point x="680" y="1328"/>
-			<point x="258" y="1106"/>
+			<point x="1894" y="1165"/>
+			<point x="1487" y="1301"/>
+			<point x="1088" y="1301" type="qcurve" smooth="yes"/>
+			<point x="680" y="1301"/>
+			<point x="258" y="1098"/>
 			<point x="258" y="899" type="qcurve" smooth="yes"/>
 			<point x="258" y="544" type="line" smooth="yes"/>
 			<point x="258" y="356"/>

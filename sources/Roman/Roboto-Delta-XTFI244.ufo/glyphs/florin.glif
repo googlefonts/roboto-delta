@@ -4,10 +4,10 @@
 	<advance width="423"/>
 	<outline>
 		<contour>
-			<point x="281" y="882" type="line"/>
-			<point x="281" y="740" type="line"/>
-			<point x="36" y="740" type="line"/>
-			<point x="36" y="882" type="line"/>
+			<point x="311" y="882" type="line"/>
+			<point x="311" y="740" type="line"/>
+			<point x="6" y="740" type="line"/>
+			<point x="6" y="882" type="line"/>
 		</contour>
 		<contour>
 			<point x="251" y="111" type="line" smooth="yes"/>

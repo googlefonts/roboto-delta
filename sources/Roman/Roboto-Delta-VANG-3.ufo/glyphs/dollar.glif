@@ -21,9 +21,9 @@
 			<point x="37.4222407982" y="946"/>
 			<point x="29.4038505679" y="1099" type="qcurve" smooth="yes"/>
 			<point x="21.2806447791" y="1254"/>
-			<point x="250.5894578053" y="1458"/>
-			<point x="462.5894578053" y="1458" type="qcurve" smooth="yes"/>
-			<point x="675.5894578053" y="1458"/>
+			<point x="251" y="1458"/>
+			<point x="463" y="1458" type="qcurve" smooth="yes"/>
+			<point x="676" y="1458"/>
 			<point x="938.2763925854" y="1235"/>
 			<point x="946.6092294914" y="1076" type="qcurve" smooth="yes"/>
 			<point x="947.1857150636" y="1065" type="line"/>

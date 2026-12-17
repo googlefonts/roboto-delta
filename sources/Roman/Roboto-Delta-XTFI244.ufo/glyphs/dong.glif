@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="dong" format="2">
 	<unicode hex="20AB"/>
-	<advance width="434"/>
+	<advance width="475"/>
 	<outline>
 		<contour>
 			<point x="15" y="480" type="qcurve" smooth="yes"/>
@@ -41,10 +41,10 @@
 			<point x="205" y="492" type="qcurve" smooth="yes"/>
 		</contour>
 		<contour>
-			<point x="431" y="1156" type="line"/>
+			<point x="471" y="1156" type="line"/>
 			<point x="148" y="1156" type="line"/>
 			<point x="148" y="1302" type="line"/>
-			<point x="431" y="1302" type="line"/>
+			<point x="471" y="1302" type="line"/>
 		</contour>
 		<contour>
 			<point x="430" y="-266" type="line"/>
