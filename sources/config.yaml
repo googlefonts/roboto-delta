@@ -622,6 +622,167 @@ stat:
       - name: Italic
         value: 1
         flags: 0
+# The named instances of the fvar table. gftools makes the nine weights
+# from Thin to Black. This list replaces them, to add Hairline and
+# ExtraBlack at the two ends of the weight axis. Each instance gives a
+# value for each axis that is not hidden.
+fvarInstances:
+  "RobotoDelta[GRAD,XTSP,opsz,wdth,wght].ttf":
+    - name: Hairline
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 1
+        GRAD: 0
+        XTSP: 0
+    - name: Thin
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 100
+        GRAD: 0
+        XTSP: 0
+    - name: ExtraLight
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 200
+        GRAD: 0
+        XTSP: 0
+    - name: Light
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 300
+        GRAD: 0
+        XTSP: 0
+    - name: Regular
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 400
+        GRAD: 0
+        XTSP: 0
+    - name: Medium
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 500
+        GRAD: 0
+        XTSP: 0
+    - name: SemiBold
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 600
+        GRAD: 0
+        XTSP: 0
+    - name: Bold
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 700
+        GRAD: 0
+        XTSP: 0
+    - name: ExtraBold
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 800
+        GRAD: 0
+        XTSP: 0
+    - name: Black
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 900
+        GRAD: 0
+        XTSP: 0
+    - name: ExtraBlack
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 1000
+        GRAD: 0
+        XTSP: 0
+  "RobotoDelta-Italic[GRAD,XTSP,opsz,wdth,wght].ttf":
+    - name: Hairline Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 1
+        GRAD: 0
+        XTSP: 0
+    - name: Thin Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 100
+        GRAD: 0
+        XTSP: 0
+    - name: ExtraLight Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 200
+        GRAD: 0
+        XTSP: 0
+    - name: Light Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 300
+        GRAD: 0
+        XTSP: 0
+    - name: Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 400
+        GRAD: 0
+        XTSP: 0
+    - name: Medium Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 500
+        GRAD: 0
+        XTSP: 0
+    - name: SemiBold Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 600
+        GRAD: 0
+        XTSP: 0
+    - name: Bold Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 700
+        GRAD: 0
+        XTSP: 0
+    - name: ExtraBold Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 800
+        GRAD: 0
+        XTSP: 0
+    - name: Black Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 900
+        GRAD: 0
+        XTSP: 0
+    - name: ExtraBlack Italic
+      coordinates:
+        opsz: 14
+        wdth: 100
+        wght: 1000
+        GRAD: 0
+        XTSP: 0
 recipe:
   # Add the meta table (dlng/slng script tags); appended to the
   # auto-generated VF steps because these are all postprocesses
