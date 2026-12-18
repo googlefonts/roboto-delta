@@ -655,3 +655,18 @@ recipe:
       args: --no-verify --axes opsz,wdth,wght,GRAD,XTSP --grid opsz,wdth,wght
     - operation: rename
       name: Roboto Delta
+
+    # The nine-axis flatten: the five user axes and the primary
+    # parametric axes XOPQ, YOPQ, XTRA and YTLC
+  "../fonts/variable/avar1/RobotoDelta[GRAD,XOPQ,XTRA,XTSP,YOPQ,YTLC,opsz,wdth,wght].ttf":
+    - source: "../fonts/variable/RobotoDelta[GRAD,XTSP,opsz,wdth,wght].ttf"
+    - operation: avar2ToAvar1
+      args: --no-verify --axes opsz,wdth,wght,GRAD,XTSP,XOPQ,YOPQ,XTRA,YTLC --grid opsz,wdth,wght
+    - operation: rename
+      name: Roboto Delta
+  "../fonts/variable/avar1/RobotoDelta-Italic[GRAD,XOPQ,XTRA,XTSP,YOPQ,YTLC,opsz,wdth,wght].ttf":
+    - source: "../fonts/variable/RobotoDelta-Italic[GRAD,XTSP,opsz,wdth,wght].ttf"
+    - operation: avar2ToAvar1
+      args: --no-verify --axes opsz,wdth,wght,GRAD,XTSP,XOPQ,YOPQ,XTRA,YTLC --grid opsz,wdth,wght
+    - operation: rename
+      name: Roboto Delta
