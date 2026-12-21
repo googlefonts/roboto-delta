@@ -5017,6 +5017,48 @@
         <dimension name="BDSZ" xvalue="0"/>
       </location>
     </source>
+    <source filename="instances/Roboto-Delta-opsz144-wdth25-wght400.ufo" name="::fontra075" familyname="Roboto Delta" stylename="opsz144-wdth25-wght600" layer="opsz144-wdth25-wght600">
+      <location>
+        <dimension name="opsz" xvalue="1"/>
+        <dimension name="wght" xvalue="600"/>
+        <dimension name="wdth" xvalue="25"/>
+        <dimension name="GRAD" xvalue="0"/>
+        <dimension name="XTSP" xvalue="0"/>
+        <dimension name="XOPQ" xvalue="96"/>
+        <dimension name="YOPQ" xvalue="79"/>
+        <dimension name="XTRA" xvalue="463"/>
+        <dimension name="WDSP" xvalue="246"/>
+        <dimension name="VANG" xvalue="0"/>
+        <dimension name="VROT" xvalue="0"/>
+        <dimension name="YTAS" xvalue="728"/>
+        <dimension name="YTDE" xvalue="-208"/>
+        <dimension name="YTFI" xvalue="743"/>
+        <dimension name="YTLC" xvalue="526"/>
+        <dimension name="YTOS" xvalue="30"/>
+        <dimension name="YTUC" xvalue="728"/>
+        <dimension name="YTTL" xvalue="25"/>
+        <dimension name="XTTW" xvalue="5"/>
+        <dimension name="STUI" xvalue="92"/>
+        <dimension name="STUO" xvalue="92"/>
+        <dimension name="STLI" xvalue="32"/>
+        <dimension name="STLO" xvalue="32"/>
+        <dimension name="BARS" xvalue="1000"/>
+        <dimension name="XTUD" xvalue="463"/>
+        <dimension name="XTUR" xvalue="463"/>
+        <dimension name="YOPE" xvalue="79"/>
+        <dimension name="YOLB" xvalue="132"/>
+        <dimension name="XOUC" xvalue="96"/>
+        <dimension name="XOLC" xvalue="96"/>
+        <dimension name="XOFI" xvalue="96"/>
+        <dimension name="XTUC" xvalue="463"/>
+        <dimension name="XTLC" xvalue="463"/>
+        <dimension name="XTFI" xvalue="463"/>
+        <dimension name="YOUC" xvalue="79"/>
+        <dimension name="YOLC" xvalue="79"/>
+        <dimension name="YOFI" xvalue="79"/>
+        <dimension name="BDSZ" xvalue="0"/>
+      </location>
+    </source>
   </sources>
 
   <lib>
