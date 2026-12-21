@@ -4,6 +4,6 @@
 	<advance width="1106"/>
 	<outline>
 		<component base="L"/>
-		<component base="dotaccentcomb.case" xOffset="822.5" yOffset="-978"/>
+		<component base="dotaccentcomb.case" xOffset="614.619683" yOffset="-978"/>
 	</outline>
 </glyph>
