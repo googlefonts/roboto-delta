@@ -29,8 +29,8 @@
 			<point x="609.7254285316" y="1112" type="line"/>
 			<point x="908.7254285316" y="1112" type="line"/>
 			<point x="914.4971333098" y="1137" type="line"/>
-			<point x="1113.958869692" y="1139" type="line"/>
-			<point x="1077.7125636853" y="982" type="line"/>
+			<point x="1114" y="1137" type="line"/>
+			<point x="1078" y="980" type="line"/>
 			<point x="898.2508273031" y="980" type="line"/>
 			<point x="901.7138501699" y="995" type="line"/>
 			<point x="582.7138501699" y="995" type="line"/>
@@ -49,8 +49,8 @@
 			<point x="534.699698839" y="852" type="line"/>
 			<point x="868.699698839" y="852" type="line"/>
 			<point x="872.1627217059" y="867" type="line"/>
-			<point x="1051.6244580881" y="869" type="line"/>
-			<point x="1015.3781520814" y="712" type="line"/>
+			<point x="1052" y="867" type="line"/>
+			<point x="1015" y="710" type="line"/>
 			<point x="795.9164156991" y="710" type="line"/>
 			<point x="801.4572522862" y="734" type="line"/>
 			<point x="507.4572522862" y="734" type="line"/>

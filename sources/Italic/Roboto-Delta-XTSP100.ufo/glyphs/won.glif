@@ -31,8 +31,8 @@
 			<point x="1091.3032807059" y="1007" type="line"/>
 			<point x="1679.3032807059" y="1007" type="line"/>
 			<point x="1681.4288463226" y="1017" type="line"/>
-			<point x="1934.853959446" y="1019" type="line"/>
-			<point x="1905.7337104972" y="882" type="line"/>
+			<point x="1935" y="1017" type="line"/>
+			<point x="1906" y="880" type="line"/>
 			<point x="1652.3085973738" y="880" type="line"/>
 			<point x="1653.3713801822" y="885" type="line"/>
 			<point x="1065.3713801822" y="885" type="line"/>
@@ -51,8 +51,8 @@
 			<point x="1013.8457013131" y="652" type="line"/>
 			<point x="1524.8457013131" y="652" type="line"/>
 			<point x="1525.9084841214" y="657" type="line"/>
-			<point x="1819.3335972448" y="659" type="line"/>
-			<point x="1790.213348296" y="522" type="line"/>
+			<point x="1819" y="657" type="line"/>
+			<point x="1790" y="520" type="line"/>
 			<point x="1496.7882351726" y="520" type="line"/>
 			<point x="1498.9138007893" y="530" type="line"/>
 			<point x="987.9138007893" y="530" type="line"/>

@@ -38,27 +38,27 @@
 		</contour>
 		<contour>
 			<point x="269" y="108" type="line"/>
-			<point x="232" y="-125" type="line"/>
-			<point x="73" y="-125" type="line"/>
+			<point x="224.8540772532" y="-170" type="line"/>
+			<point x="66.0221518987" y="-170" type="line"/>
 			<point x="122" y="191" type="line"/>
 		</contour>
 		<contour>
-			<point x="336" y="1570" type="line"/>
+			<point x="338.3092783505" y="1586" type="line"/>
 			<point x="308" y="1376" type="line"/>
 			<point x="150" y="1380" type="line"/>
-			<point x="178" y="1570" type="line"/>
+			<point x="180.3578947368" y="1586" type="line"/>
 		</contour>
 		<contour>
 			<point x="425" y="96" type="line"/>
-			<point x="394" y="-125" type="line"/>
-			<point x="235" y="-125" type="line"/>
+			<point x="387.6877828054" y="-170" type="line"/>
+			<point x="228.8073394495" y="-170" type="line"/>
 			<point x="265" y="93" type="line"/>
 		</contour>
 		<contour>
-			<point x="478" y="1570" type="line"/>
+			<point x="480.5396825397" y="1586" type="line"/>
 			<point x="438" y="1318" type="line"/>
 			<point x="301" y="1375" type="line"/>
-			<point x="330" y="1570" type="line"/>
+			<point x="332.3794871795" y="1586" type="line"/>
 		</contour>
 	</outline>
 </glyph>

@@ -26,8 +26,8 @@
 		<contour>
 			<point x="424" y="0" type="line"/>
 			<point x="264" y="0" type="line"/>
-			<point x="629.2334783606" y="1582" type="line"/>
-			<point x="789.2334783606" y="1582" type="line"/>
+			<point x="630.1569511251" y="1586" type="line"/>
+			<point x="790.1569511251" y="1586" type="line"/>
 		</contour>
 	</outline>
 </glyph>
