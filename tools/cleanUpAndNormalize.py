@@ -94,8 +94,13 @@ def signature(node):
 
 
 def glyph_signature(root):
-    # The normalizer groups top-level elements by type.
-    return dict(root.attrib), [signature(e) for e in sorted(root, key=lambda e: e.tag)]
+    # An empty outline is equivalent to an absent outline.
+    elements = [e for e in root
+        if not (e.tag == "outline"
+            and not len(e)
+            and not e.attrib
+            and not (e.text or "").strip())]
+    return dict(root.attrib), [signature(e) for e in sorted(elements, key=lambda e: e.tag)]
 
 
 def glif(raw, counts, options):
