@@ -5,13 +5,13 @@
 	<outline>
 		<contour>
 			<point x="114" y="1052" type="line"/>
-			<point x="114" y="0" type="line"/>
-			<point x="358" y="0" type="line"/>
-			<point x="358" y="866" type="line"/>
-			<point x="770" y="866" type="line"/>
-			<point x="770" y="0" type="line"/>
-			<point x="1014" y="0" type="line"/>
 			<point x="1014" y="1052" type="line"/>
+			<point x="1014" y="0" type="line"/>
+			<point x="770" y="0" type="line"/>
+			<point x="770" y="866" type="line"/>
+			<point x="358" y="866" type="line"/>
+			<point x="358" y="0" type="line"/>
+			<point x="114" y="0" type="line"/>
 		</contour>
 	</outline>
 </glyph>
