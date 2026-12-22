@@ -30,8 +30,8 @@
 			<point x="820" y="1112" type="line"/>
 			<point x="820" y="1137" type="line"/>
 			<point x="1019" y="1137" type="line"/>
-			<point x="1019" y="824" type="line"/>
-			<point x="840" y="824" type="line"/>
+			<point x="1019" y="814" type="line"/>
+			<point x="840" y="814" type="line"/>
 			<point x="840" y="839" type="line"/>
 			<point x="521" y="839" type="line"/>
 		</contour>

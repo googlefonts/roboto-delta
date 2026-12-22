@@ -7,7 +7,7 @@
 			<point x="306.2588231042" y="0" type="line"/>
 			<point x="-118.7411768958" y="0" type="line"/>
 			<point x="-84.7321270286" y="160" type="line"/>
-			<point x="-69.7321270286" y="160" type="line" smooth="yes"/>
+			<point x="-79.7321270286" y="160" type="line" smooth="yes"/>
 			<point x="-59.7321270286" y="160"/>
 			<point x="0.1271490853" y="324"/>
 			<point x="25.5227374041" y="467" type="qcurve" smooth="yes"/>
@@ -35,14 +35,14 @@
 		</contour>
 		<contour>
 			<point x="362.870701184" y="431" type="line"/>
-			<point x="-41.129298816" y="431" type="line"/>
-			<point x="-7.3328055105" y="590" type="line"/>
+			<point x="-57.129298816" y="431" type="line"/>
+			<point x="-23.3328055105" y="590" type="line"/>
 			<point x="396.6671944895" y="590" type="line"/>
 		</contour>
 		<contour>
 			<point x="431.9515837268" y="756" type="line"/>
-			<point x="27.9515837268" y="756" type="line"/>
-			<point x="61.960633594" y="916" type="line"/>
+			<point x="11.9515837268" y="756" type="line"/>
+			<point x="45.960633594" y="916" type="line"/>
 			<point x="465.960633594" y="916" type="line"/>
 		</contour>
 	</outline>

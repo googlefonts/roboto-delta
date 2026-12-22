@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="franc" format="2">
 	<unicode hex="20A3"/>
-	<advance width="418"/>
+	<advance width="408"/>
 	<outline>
 		<contour>
-			<point x="-72.7411768958" y="0" type="line"/>
-			<point x="236.7411768958" y="1456" type="line"/>
-			<point x="550.7411768958" y="1456" type="line"/>
-			<point x="517.1572401519" y="1298" type="line"/>
-			<point x="395.1572401519" y="1298" type="line"/>
-			<point x="119.2588231042" y="0" type="line"/>
+			<point x="-82.7411768958" y="0" type="line"/>
+			<point x="226.7411768958" y="1456" type="line"/>
+			<point x="540.7411768958" y="1456" type="line"/>
+			<point x="507.1572401519" y="1298" type="line"/>
+			<point x="385.1572401519" y="1298" type="line"/>
+			<point x="109.2588231042" y="0" type="line"/>
 		</contour>
 		<contour>
 			<point x="-85.8244346414" y="296" type="line"/>
 			<point x="-52.2404978976" y="454" type="line"/>
-			<point x="268.7595021024" y="454" type="line"/>
-			<point x="235.1755653586" y="296" type="line"/>
+			<point x="278.7595021024" y="454" type="line"/>
+			<point x="245.1755653586" y="296" type="line"/>
 		</contour>
 		<contour>
-			<point x="178.6860859582" y="703" type="line"/>
-			<point x="212.2700227021" y="861" type="line"/>
-			<point x="396.2700227021" y="861" type="line"/>
-			<point x="362.6860859582" y="703" type="line"/>
+			<point x="168.6860859582" y="703" type="line"/>
+			<point x="202.2700227021" y="861" type="line"/>
+			<point x="386.2700227021" y="861" type="line"/>
+			<point x="352.6860859582" y="703" type="line"/>
 		</contour>
 	</outline>
 </glyph>

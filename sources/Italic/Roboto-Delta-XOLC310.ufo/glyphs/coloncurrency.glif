@@ -41,41 +41,41 @@
 			<point x="556.2995475066" y="720" type="line"/>
 			<point x="316.8238683794" y="45" type="line"/>
 			<point x="317.0848412143" y="18" type="line"/>
-			<point x="266.6892528955" y="-125" type="line"/>
-			<point x="107.6892528955" y="-125" type="line"/>
+			<point x="250.8305013266" y="-170" type="line"/>
+			<point x="91.7525262044" y="-170" type="line"/>
 			<point x="187.7270358329" y="101" type="line"/>
 			<point x="207.2535064363" y="127" type="line"/>
 			<point x="425.7632353017" y="741" type="line"/>
 		</contour>
 		<contour>
-			<point x="868.9726249262" y="1570" type="line"/>
+			<point x="874.7068632463" y="1586" type="line"/>
 			<point x="817.3644800457" y="1426" type="line"/>
 			<point x="799.9007922506" y="1405" type="line"/>
 			<point x="556.2995475066" y="720" type="line"/>
 			<point x="425.7632353017" y="741" type="line"/>
 			<point x="662.3259053739" y="1407" type="line"/>
 			<point x="660.2147062924" y="1430" type="line"/>
-			<point x="710.9726249262" y="1570" type="line"/>
+			<point x="716.7735299129" y="1586" type="line"/>
 		</contour>
 		<contour>
 			<point x="811.5219456698" y="674" type="line"/>
 			<point x="587.761085571" y="40" type="line"/>
 			<point x="588.4471715293" y="15" type="line"/>
-			<point x="538.6892528955" y="-125" type="line"/>
-			<point x="379.6892528955" y="-125" type="line"/>
+			<point x="522.6956361918" y="-170" type="line"/>
+			<point x="363.8833317079" y="-170" type="line"/>
 			<point x="427.8095018443" y="12" type="line"/>
 			<point x="447.3359724477" y="38" type="line"/>
 			<point x="681.1981900266" y="696" type="line"/>
 		</contour>
 		<contour>
-			<point x="1140.9726249262" y="1570" type="line"/>
+			<point x="1146.9857748109" y="1586" type="line"/>
 			<point x="1067.3115388388" y="1374" type="line"/>
 			<point x="1049.4227379204" y="1351" type="line"/>
 			<point x="811.5219456698" y="674" type="line"/>
 			<point x="681.1981900266" y="696" type="line"/>
 			<point x="935.1761316206" y="1411" type="line"/>
 			<point x="932.427262854" y="1431" type="line"/>
-			<point x="982.9726249262" y="1570" type="line"/>
+			<point x="988.7907961" y="1586" type="line"/>
 		</contour>
 	</outline>
 </glyph>

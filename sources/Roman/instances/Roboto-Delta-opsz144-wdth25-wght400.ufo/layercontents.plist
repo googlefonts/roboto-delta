@@ -6,5 +6,9 @@
 			<string>foreground</string>
 			<string>glyphs</string>
 		</array>
+		<array>
+			<string>opsz144-wdth25-wght600</string>
+			<string>glyphs.opsz144-wdth25-wght600</string>
+		</array>
 	</array>
 </plist>
