@@ -3,10 +3,10 @@
 	<unicode hex="0331"/>
 	<outline>
 		<contour>
-			<point x="137.3654972522" y="-103" type="line"/>
-			<point x="48.0917413508" y="-523" type="line"/>
 			<point x="-579.9082586492" y="-523" type="line"/>
 			<point x="-490.6345027478" y="-103" type="line"/>
+			<point x="137.3654972522" y="-103" type="line"/>
+			<point x="48.0917413508" y="-523" type="line"/>
 		</contour>
 	</outline>
 	<anchor name="_bottom" x="-154.7411768958" y="0"/>
