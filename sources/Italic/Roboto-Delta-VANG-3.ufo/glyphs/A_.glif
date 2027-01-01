@@ -1,33 +1,33 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <glyph name="A" format="2">
-	<unicode hex="0041"/>
-	<advance width="1280"/>
-	<outline>
-		<contour>
-			<point x="38" y="0" type="line"/>
-			<point x="515.1701955711" y="1466" type="line"/>
-			<point x="687.1701955711" y="1466" type="line"/>
-			<point x="1318" y="0" type="line"/>
-			<point x="1118" y="0" type="line"/>
-			<point x="660.3514427887" y="1100" type="line" smooth="yes"/>
-			<point x="646.6219860723" y="1133"/>
-			<point x="625.3727037568" y="1195"/>
-			<point x="616.6432470404" y="1228" type="qcurve"/>
-			<point x="606.6432470404" y="1228" type="line"/>
-			<point x="601.3727037568" y="1195"/>
-			<point x="586.6219860723" y="1133"/>
-			<point x="576.3514427887" y="1100" type="qcurve" smooth="yes"/>
-			<point x="230" y="0" type="line"/>
-		</contour>
-		<contour>
-			<point x="256.0850438724" y="380" type="line"/>
-			<point x="306.8046147457" y="538" type="line"/>
-			<point x="990.8046147457" y="538" type="line"/>
-			<point x="1057.0850438724" y="380" type="line"/>
-		</contour>
-	</outline>
-	<anchor name="bottom" x="678" y="0"/>
-	<anchor name="ogonek" x="1212" y="0"/>
-	<anchor name="top" x="601.6942733639" y="1456"/>
-	<anchor name="tonos" x="244.71404505" y="1074"/>
+  <advance width="1280"/>
+  <unicode hex="0041"/>
+  <anchor x="678" y="0" name="bottom"/>
+  <anchor x="1212" y="0" name="ogonek"/>
+  <anchor x="601.6942733639" y="1456" name="top"/>
+  <anchor x="244.71404505" y="1074" name="tonos"/>
+  <outline>
+    <contour>
+      <point x="38" y="0" type="line"/>
+      <point x="515.1701955711" y="1466" type="line"/>
+      <point x="687.1701955711" y="1466" type="line"/>
+      <point x="1318" y="0" type="line"/>
+      <point x="1118" y="0" type="line"/>
+      <point x="660.3514427887" y="1100" type="line" smooth="yes"/>
+      <point x="646.6219860723" y="1133"/>
+      <point x="625.3727037568" y="1195"/>
+      <point x="616.6432470404" y="1228" type="qcurve"/>
+      <point x="606.6432470404" y="1228" type="line"/>
+      <point x="601.3727037568" y="1195"/>
+      <point x="586.6219860723" y="1133"/>
+      <point x="576.3514427887" y="1100" type="qcurve" smooth="yes"/>
+      <point x="230" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="256.0850438724" y="380" type="line"/>
+      <point x="306.8046147457" y="538" type="line"/>
+      <point x="990.8046147457" y="538" type="line"/>
+      <point x="1057.0850438724" y="380" type="line"/>
+    </contour>
+  </outline>
 </glyph>

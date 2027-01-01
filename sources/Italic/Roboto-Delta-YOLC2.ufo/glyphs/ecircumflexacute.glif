@@ -4,7 +4,7 @@
 	<advance width="1088"/>
 	<outline>
 		<component base="e"/>
-		<component base="circumflexcomb-stack" xOffset="560" yOffset="-1"/>
-		<component base="acutecomb-stack" xOffset="784" yOffset="167"/>
+		<component base="circumflexcomb-stack" xOffset="559.787443" yOffset="-1"/>
+		<component base="acutecomb-stack" xOffset="819.496946" yOffset="167"/>
 	</outline>
 </glyph>

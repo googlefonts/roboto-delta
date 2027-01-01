@@ -4,7 +4,7 @@
 	<advance width="1280"/>
 	<outline>
 		<component base="A"/>
-		<component base="brevecomb-stack.case" xOffset="640" yOffset="100"/>
-		<component base="hookabovecombstack.case" xOffset="702.066516" yOffset="392"/>
+		<component base="brevecomb-stack.case" xOffset="661.255656" yOffset="100"/>
+		<component base="hookabovecombstack.case" xOffset="723.322172" yOffset="392"/>
 	</outline>
 </glyph>
