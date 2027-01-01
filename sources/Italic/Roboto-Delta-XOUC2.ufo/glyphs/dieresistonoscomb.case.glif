@@ -2,6 +2,9 @@
 <glyph name="dieresistonoscomb.case" format="2">
 	<outline>
 		<contour>
+			<point x="-152" y="1527" type="qcurve" smooth="yes"/>
+			<point x="-156" y="1527"/>
+			<point x="-161" y="1532"/>
 			<point x="-161" y="1536" type="qcurve" smooth="yes"/>
 			<point x="-161" y="1540"/>
 			<point x="-156" y="1545"/>
@@ -11,9 +14,6 @@
 			<point x="-143" y="1536" type="qcurve" smooth="yes"/>
 			<point x="-143" y="1532"/>
 			<point x="-148" y="1527"/>
-			<point x="-152" y="1527" type="qcurve" smooth="yes"/>
-			<point x="-156" y="1527"/>
-			<point x="-161" y="1532"/>
 		</contour>
 		<contour>
 			<point x="51" y="1524" type="line"/>
@@ -22,6 +22,9 @@
 			<point x="37" y="1869" type="line"/>
 		</contour>
 		<contour>
+			<point x="151" y="1527" type="qcurve" smooth="yes"/>
+			<point x="147" y="1527"/>
+			<point x="142" y="1532"/>
 			<point x="142" y="1536" type="qcurve" smooth="yes"/>
 			<point x="142" y="1540"/>
 			<point x="147" y="1545"/>
@@ -31,9 +34,6 @@
 			<point x="160" y="1536" type="qcurve" smooth="yes"/>
 			<point x="160" y="1532"/>
 			<point x="155" y="1527"/>
-			<point x="151" y="1527" type="qcurve" smooth="yes"/>
-			<point x="147" y="1527"/>
-			<point x="142" y="1532"/>
 		</contour>
 	</outline>
 </glyph>

@@ -5,6 +5,6 @@
 	<outline>
 		<component base="E"/>
 		<component base="circumflexcomb-stack.case" xOffset="644"/>
-		<component base="hookcomb-stack.case" xOffset="1356" yOffset="96"/>
+		<component base="hookcomb-stack.case" xOffset="1387.033258" yOffset="146"/>
 	</outline>
 </glyph>

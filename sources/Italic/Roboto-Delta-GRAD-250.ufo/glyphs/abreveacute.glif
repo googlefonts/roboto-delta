@@ -5,6 +5,6 @@
 	<outline>
 		<component base="a"/>
 		<component base="brevecomb-stack" xOffset="556"/>
-		<component base="acutecomb-stack" xOffset="556" yOffset="397"/>
+		<component base="acutecomb-stack" xOffset="640.384955" yOffset="397"/>
 	</outline>
 </glyph>

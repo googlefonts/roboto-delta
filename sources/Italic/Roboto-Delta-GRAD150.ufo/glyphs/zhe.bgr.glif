@@ -3,10 +3,10 @@
 	<advance width="1525"/>
 	<outline>
 		<contour>
-			<point x="60.2588231042" y="0" type="line"/>
 			<point x="-211.7411768958" y="0" type="line"/>
 			<point x="447.4107465882" y="697" type="line"/>
 			<point x="565.8895926527" y="544" type="line"/>
+			<point x="60.2588231042" y="0" type="line"/>
 		</contour>
 		<contour>
 			<point x="485.2588231042" y="0" type="line"/>
